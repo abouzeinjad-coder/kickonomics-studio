@@ -1,7 +1,7 @@
 // 3D cover backgrounds rendered in code. No people, logos or text.
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
-const kind = window.SCENE, W = 1080, H = 1350;
+const empty = window.SCENE.endsWith('-empty'), kind = window.SCENE.replace('-empty', ''), W = 1080, H = 1350;
 let seed = 7; const R = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 r.setPixelRatio(1.5); r.setSize(W, H); r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.05;
@@ -59,5 +59,6 @@ if (night) {
   for (let i = 0; i < 90; i++) { const y = R() * 8.2, w = kind === 'coins' ? 5 : (8.6 - y) * .62; dot((R() - .5) * 2 * w, y + .8, -6 - R() * 3, .22 + R() * .5, [0xf2b705, 0xffdf8a, 0x2fae7a][i % 3], .22 + R() * .35); }
   light(0xffe2a6, 260, -5, 8, 6, true); light(0x5fe0a8, 160, 7, 4, -3);
 }
+if (empty) scene.children.filter(o => o.isMesh && o !== floor).forEach(o => { o.visible = false; });
 if (kind === 'gold') scene.children.filter(o => o.isMesh || o.isSprite && o.position.z > -5).forEach(o => { o.visible = false; });
 floor.receiveShadow = true; scene.add(floor); r.render(scene, cam); window.DONE = 1;

@@ -1,7 +1,7 @@
 // node heroes/build.js : renders posts/<id>/hero.jpg for the code-made covers (needs: npm i three esbuild)
 const { buildSync } = require('esbuild'), { chromium } = require('playwright'), path = require('path'), fs = require('fs');
 // kind 'gold' = lights only, used behind player cut-outs
-const all = { 'ronaldo-christmas-day': 'ronaldo', 'boxing-day-money': 'boxing', 'enzo-125m': 'stadium', 'world-cup-money': 'stadium', 'neymar-record': 'coins', 'football-money-2026': 'coins' };
+const all = { 'ronaldo-christmas-day': 'ronaldo', 'boxing-day-money': 'boxing', 'enzo-125m': 'stadium', 'world-cup-money': 'stadium', 'neymar-record': 'coins', 'football-money-2026': 'coins', '../assets/cover-stadium': 'stadium-empty', '../assets/cover-lights': 'coins-empty' };
 const ids = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(all); // node heroes/build.js [post-id ...]
 const jobs = ids.map(id => [all[id], id]);
 (async () => {
