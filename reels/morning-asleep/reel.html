@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../pitch.css"><body><script src="../pitch.js"></script><script>
+pitch({duration:15,cuts:[0,3,8.4,11.4],lines:['You slept for <b>8 hours.</b>','Haaland kept <b>earning.</b>','All that before <b>breakfast.</b>','What would you buy first? 👇<small>New one tomorrow at 8</small>'],
+src:'Our own calculation from an estimated £525K a week, before tax and bonuses, not confirmed by the club. Source: Capology',
+svg:'<defs><linearGradient id="go" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#B98A00"/><stop offset="1" stop-color="#FFD03A"/></linearGradient></defs><g id="bs">'+[...Array(8)].map((_,k)=>'<rect x="'+(50+k*97)+'" width="80" rx="6" fill="url(#go)"/>').join('')+'</g>',
+init(a){document.body.insertAdjacentHTML('beforeend','<span class="tk" id="t0">11 PM</span><span class="tk" id="t1">7 AM</span>')},
+tick(t,i,u,a){const T=i===0?0:i===1?cl((u-.3)/4.2)*8:8,R=[...document.querySelectorAll('#bs rect')],top=k=>1150-(k+1)*88;R.forEach((r,k)=>{const h=(k+1)*88*eo((T-k)/.7);r.setAttribute('y',1150-h);r.setAttribute('height',h)});
+const k=Math.min(7,Math.floor(T)),f=T>=8?1:T-k,x0=k?90+(k-1)*97:90,y0=k?top(k-1):1150,x=x0+(90+k*97-x0)*io(f),y=y0+(top(k)-y0)*io(f),h=T>0&&T<8?Math.sin(Math.PI*f)*85:0;
+const e=T>=8?Math.abs(Math.sin(t*3))*14:0;a.ball(x,y,h+e,48,-T*1.3,T*.8);const v=Math.round(T/8*25)*1000;
+const q=a.at(300,120);a.label('£'+(v?v.toLocaleString('en-GB'):'0'),540,745,cl(T*2));[['#t0',90],['#t1',769]].forEach(([s,X])=>{const p=a.at(X,1195);$(s).style.left=(p[0]-50)+'px';$(s).style.top=(p[1]-20)+'px'})}})</script>

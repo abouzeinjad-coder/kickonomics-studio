@@ -1,4 +1,4 @@
-# morning.py out.wav seconds "cuts" : calm original coffee music made in code (soft keys, brushed beat, cup clink), no licensed music
+# morning.py out.wav seconds "cuts" : calm original morning music made in code (soft keys, brushed beat, ball kick on each cut), no licensed music
 import sys,wave,numpy as np
 out,T,cuts=sys.argv[1],float(sys.argv[2]),[float(x) for x in sys.argv[3].split(',')]
 R=48000;n=int(T*R);a=np.zeros(n);rng=np.random.default_rng(8)
@@ -22,6 +22,6 @@ for i in range(int(T/b)+1):
     else: add(i*b,np.diff(rng.normal(size=len(x)+1))*np.exp(-x*22),.07)
     add(i*b+b/2,np.diff(rng.normal(size=len(x)+1))*np.exp(-x*60),.035)
 for c in cuts:
-    x=np.arange(int(.7*R))/R;add(c,sum(g*np.sin(2*np.pi*f*x)*np.exp(-x*d) for f,g,d in((2380,1,9),(3910,.5,14),(5620,.3,20))),.09)
+    x=np.arange(int(.4*R))/R;add(c,np.sin(2*np.pi*(70*x+3*(1-np.exp(-x*35))))*np.exp(-x*13),.55);y=x[:int(.05*R)];add(c,np.diff(rng.normal(size=len(y)+1))*np.exp(-y*110),.22)  # ball kick
 f=int(.5*R);a[-f:]*=np.linspace(1,0,f);a=np.tanh(a*1.1);a=a/np.abs(a).max()*.75
 w=wave.open(out,'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(R);w.writeframes((a*32767).astype('<i2').tobytes())
