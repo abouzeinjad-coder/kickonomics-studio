@@ -1,0 +1,86 @@
+{
+  "hero": "hero.jpg",
+  "heroPos": "50% 70%",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "CLUB FINANCES",
+      "title": "Real Madrid’s *money machine*",
+      "sub": "Where the richest club in the world gets its money."
+    },
+    {
+      "type": "stat",
+      "crest": "realmadrid",
+      "label": "Revenue · 2024/25",
+      "value": "€1.16BN",
+      "size": 210,
+      "text": "The highest in world football, *3 years in a row.*",
+      "source": "Deloitte Football Money League 2026",
+      "imagePrompt": "A towering golden stack of euro coins inside a white marble stadium tunnel",
+      "image": "slide2.jpg"
+    },
+    {
+      "type": "bars",
+      "crest": "realmadrid",
+      "title": "Where the *€1.16bn* comes from",
+      "bars": [
+        {
+          "label": "Commercial · 51%",
+          "value": "€594M",
+          "amount": 594
+        },
+        {
+          "label": "Broadcasting* · 29%",
+          "value": "~€334M",
+          "amount": 334
+        },
+        {
+          "label": "Matchday · 20%",
+          "value": "€233M",
+          "amount": 233
+        }
+      ],
+      "note": "*Calculated: total minus commercial and matchday.",
+      "source": "Deloitte Football Money League 2026",
+      "imagePrompt": "Three glowing gold bars of different heights on a white marble pedestal in an empty luxury stadium lounge",
+      "image": "slide3.jpg"
+    },
+    {
+      "type": "stat",
+      "crest": "realmadrid",
+      "label": "Commercial · +23%",
+      "value": "€594M",
+      "text": "Sponsors and shirts. This alone would be a *top-10 club.*",
+      "source": "Deloitte Football Money League 2026",
+      "imagePrompt": "Rows of brand new white football shirts with gold trim hanging in a luxury dark boutique, spotlights",
+      "image": "slide4.jpg"
+    },
+    {
+      "type": "stat",
+      "crest": "realmadrid",
+      "label": "Matchday · −6%",
+      "value": "€233M",
+      "text": "Still the *2nd-highest* matchday income in Money League history.",
+      "source": "Deloitte Football Money League 2026",
+      "imagePrompt": "A packed giant white football stadium at night seen from the top tier, fans as tiny lights, golden floodlights",
+      "image": "slide5.jpg"
+    },
+    {
+      "type": "stat",
+      "label": "Top 20 clubs · 2024/25",
+      "value": "€12.4BN",
+      "size": 200,
+      "text": "Real Madrid alone earned *about 9%* of it.",
+      "source": "Deloitte Football Money League 2026",
+      "imagePrompt": "A gold coin standing upright on a dark marble table, surrounded by many smaller blurred coins",
+      "image": "slide6.jpg"
+    },
+    {
+      "type": "cta",
+      "title": "Which club catches *Real Madrid?*",
+      "sub": "Drop your pick in the comments 👇"
+    }
+  ],
+  "caption": "€1.16 BILLION. 💰\nReal Madrid made more money than any other club on the planet, for the 3rd year in a row.\nOver half of it comes from sponsors and shirts, not from the pitch. 👕\nSwipe to see how the money machine works ➡️\nWhich club catches them first? 👇",
+  "hashtags": "#realmadrid #halamadrid #football #footballbusiness #laliga #deloitte #moneyleague #footballfinance #kickonomics"
+}

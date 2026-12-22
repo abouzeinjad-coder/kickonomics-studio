@@ -1,0 +1,118 @@
+{
+  "hero": "hero.jpg",
+  "heroPos": "50% 53%",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "OWNERSHIP",
+      "title": "Who really owns *your club?*",
+      "sub": "States, billionaires, Wall Street… or the fans?"
+    },
+    {
+      "type": "list",
+      "title": "5 ways to *own a club*",
+      "source": "Premier League director register 2026, club websites",
+      "rows": [
+        {
+          "crest": "newcastle",
+          "kicker": "STATE FUND",
+          "name": "Newcastle",
+          "detail": "Saudi Arabia’s PIF"
+        },
+        {
+          "crest": "mancity",
+          "kicker": "ABU DHABI",
+          "name": "Man City",
+          "detail": "City Football Group · Sheikh Mansour"
+        },
+        {
+          "crest": "chelsea",
+          "kicker": "PRIVATE EQUITY",
+          "name": "Chelsea",
+          "detail": "BlueCo · led by Clearlake Capital"
+        },
+        {
+          "crest": "manutd",
+          "kicker": "FAMILY + BILLIONAIRE",
+          "name": "Man United",
+          "detail": "Glazer family + Sir Jim Ratcliffe"
+        },
+        {
+          "crest": "realmadrid",
+          "kicker": "THE FANS",
+          "name": "Real Madrid",
+          "detail": "Its members, the “socios”"
+        }
+      ],
+      "imagePrompt": "An aerial view of a city at night with a glowing football stadium in the centre like a jewel",
+      "image": "slide2.jpg"
+    },
+    {
+      "type": "stat",
+      "crest": "newcastle",
+      "label": "Newcastle United",
+      "value": "85%",
+      "text": "owned by *Saudi Arabia’s* Public Investment Fund (PIF).",
+      "source": "Premier League ownership reports, 2026",
+      "imagePrompt": "A desert at golden hour with an oil refinery silhouette on the horizon and a football lying in the sand in the foreground",
+      "image": "slide3.jpg"
+    },
+    {
+      "type": "stat",
+      "crest": "premierleague",
+      "label": "Premier League · 20 clubs",
+      "value": "Over half",
+      "size": 190,
+      "text": "of the clubs now have *American owners.*",
+      "source": "City A.M., 2026",
+      "imagePrompt": "A Wall Street style trading floor with screens glowing green and gold, a football on an empty trader desk",
+      "image": "slide4.jpg"
+    },
+    {
+      "type": "stat",
+      "crest": "bayern",
+      "label": "FC Bayern München",
+      "value": "75%",
+      "text": "belongs to the *club’s members.* Adidas, Audi & Allianz own 8.33% each.",
+      "source": "fcbayern.com",
+      "imagePrompt": "Thousands of red membership cards spread in a wave on a dark wooden table, warm light",
+      "image": "slide5.jpg"
+    },
+    {
+      "type": "stat",
+      "crest": "bayern",
+      "label": "Bayern members · Nov 2026",
+      "value": "500K+",
+      "text": "The *first club ever* to pass half a million members.",
+      "source": "FC Bayern AGM 2026, via EWN",
+      "imagePrompt": "A huge sea of fans holding up scarves in a stadium at night, seen from behind, blurred and atmospheric",
+      "image": "slide6.jpg"
+    },
+    {
+      "type": "stat",
+      "crest": "hsv",
+      "label": "Hamburger SV",
+      "value": "~75%",
+      "text": "held by HSV e.V. Kühne Holding: from 20.44% down to *under 10%.*",
+      "source": "hsv.de, ZDFheute, goldesel.de (2025–26)",
+      "imagePrompt": "A foggy harbour at night with cranes and container ships, warm lights reflecting on the water, an empty football pitch on the pier",
+      "image": "slide7.jpg"
+    },
+    {
+      "type": "cta",
+      "title": "Who owns *YOUR club?*",
+      "crests": [
+        "newcastle",
+        "mancity",
+        "chelsea",
+        "manutd",
+        "bayern",
+        "hsv",
+        "realmadrid"
+      ],
+      "sub": "Tell us in the comments 👇"
+    }
+  ],
+  "caption": "Your club might not belong to who you think. 👀\nSaudi Arabia owns 85% of Newcastle. American owners run over half the Premier League. And at Bayern, the members own 75%, with 500,000+ of them. 🏟️\nSwipe to see who owns your favourite club ➡️\nWho owns YOUR club? Tell us below 👇",
+  "hashtags": "#football #footballbusiness #premierleague #bundesliga #newcastleunited #fcbayern #hsv #chelseafc #mancity #manutd #realmadrid #kickonomics"
+}

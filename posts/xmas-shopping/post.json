@@ -1,0 +1,85 @@
+{
+  "hero": "hero.jpg",
+  "heroPos": "50% 74%",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "TRANSFER MONEY",
+      "title": "Christmas is over. Now the clubs go *shopping.*",
+      "size": 96,
+      "sub": "How much do Premier League clubs spend in January?"
+    },
+    {
+      "type": "stat",
+      "crest": "premierleague",
+      "label": "Premier League · Jan 2023",
+      "value": "£815M",
+      "text": "The most clubs have *ever* spent in a January window.",
+      "source": "Deloitte Sports Business Group, 2023",
+      "imagePrompt": "A giant pile of wrapped gifts with gold ribbons on a snowy football pitch under floodlights",
+      "image": "slide2.jpg"
+    },
+    {
+      "type": "stat",
+      "crest": "premierleague",
+      "label": "Vs. old record (£430M, 2018)",
+      "value": "+90%",
+      "text": "Almost *double* the previous January record.",
+      "source": "Deloitte Sports Business Group, 2023",
+      "imagePrompt": "Two stacks of gold coins side by side on snowy grass, one twice as tall as the other, stadium lights behind",
+      "image": "slide3.jpg"
+    },
+    {
+      "type": "stat",
+      "crest": "premierleague",
+      "label": "Deadline day · 31 Jan 2023",
+      "value": "£275M",
+      "text": "Spent in *one single day.* Also a January record.",
+      "source": "Deloitte Sports Business Group, 2023",
+      "imagePrompt": "A big analog clock showing one minute to midnight on the wall of a dark stadium tunnel, gold light",
+      "image": "slide4.jpg"
+    },
+    {
+      "type": "stat",
+      "crest": "chelsea",
+      "label": "One club · Jan 2023",
+      "value": "£300M+",
+      "size": 220,
+      "text": "*Chelsea alone* spent more than £300M that January.",
+      "source": "Deloitte figures via Football365, 2023",
+      "imagePrompt": "A blue velvet shopping bag overflowing with gold coins on a snowy luxury car park at night",
+      "image": "slide5.jpg"
+    },
+    {
+      "type": "bars",
+      "title": "Last January was *much quieter*",
+      "bars": [
+        {
+          "label": "January 2023 · record",
+          "value": "£815M",
+          "amount": 815
+        },
+        {
+          "label": "January 2026",
+          "value": "~£350–400M",
+          "amount": 375
+        }
+      ],
+      "highlight": {
+        "crest": "mancity",
+        "label": "BIGGEST DEAL OF JANUARY 2026",
+        "text": "Semenyo → Man City · *£64M*"
+      },
+      "source": "ESPN, Sports Illustrated, Sky Sports, 2026. Totals vary by source.",
+      "imagePrompt": "A quiet empty stadium at night in winter with light snow, calm and moody",
+      "image": "slide6.jpg"
+    },
+    {
+      "type": "cta",
+      "title": "How much will they spend *this January?*",
+      "sub": "Drop your guess in the comments 👇"
+    }
+  ],
+  "caption": "Christmas is over. Now the real shopping starts. 🛍️⚽\nIn January 2023, Premier League clubs spent a record £815M, £275M of it on deadline day alone.\nSwipe for the numbers ➡️\nHow much will they spend this January? Drop your guess 👇",
+  "hashtags": "#transferwindow #premierleague #football #footballbusiness #deadlineday #chelseafc #mancity #transfernews #kickonomics"
+}
