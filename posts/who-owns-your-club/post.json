@@ -11,7 +11,7 @@
     {
       "type": "list",
       "title": "5 ways to *own a club*",
-      "source": "Premier League director register 2026, club websites",
+      "source": "Club websites and press reports, 2026",
       "rows": [
         {
           "crest": "newcastle",
@@ -29,7 +29,7 @@
           "crest": "chelsea",
           "kicker": "PRIVATE EQUITY",
           "name": "Chelsea",
-          "detail": "BlueCo · led by Clearlake Capital"
+          "detail": "BlueCo · controlled by Clearlake Capital"
         },
         {
           "crest": "manutd",
@@ -51,9 +51,9 @@
       "type": "stat",
       "crest": "newcastle",
       "label": "Newcastle United",
-      "value": "85%",
+      "value": "~85%",
       "text": "owned by *Saudi Arabia’s* Public Investment Fund (PIF).",
-      "source": "Premier League ownership reports, 2026",
+      "source": "newcastleunited.com (stake since July 2024)",
       "imagePrompt": "A desert at golden hour with an oil refinery silhouette on the horizon and a football lying in the sand in the foreground",
       "image": "slide3.jpg"
     },
@@ -63,8 +63,8 @@
       "label": "Premier League · 20 clubs",
       "value": "Over half",
       "size": 190,
-      "text": "of the clubs now have *American owners.*",
-      "source": "City A.M., 2026",
+      "text": "of the clubs now have *American owners* or lead investors.",
+      "source": "City A.M., Sports Illustrated, 2026",
       "imagePrompt": "A Wall Street style trading floor with screens glowing green and gold, a football on an empty trader desk",
       "image": "slide4.jpg"
     },
@@ -72,9 +72,9 @@
       "type": "stat",
       "crest": "bayern",
       "label": "FC Bayern München",
-      "value": "75%",
-      "text": "belongs to the *club’s members.* Adidas, Audi & Allianz own 8.33% each.",
-      "source": "fcbayern.com",
+      "value": "70%",
+      "text": "belongs to the *club’s members.* It was 75% until Viessmann bought in this autumn.",
+      "source": "FC Bayern announcement Oct 2026, via footy.de",
       "imagePrompt": "Thousands of red membership cards spread in a wave on a dark wooden table, warm light",
       "image": "slide5.jpg"
     },
@@ -82,9 +82,9 @@
       "type": "stat",
       "crest": "bayern",
       "label": "Bayern members · Nov 2026",
-      "value": "500K+",
-      "text": "The *first club ever* to pass half a million members.",
-      "source": "FC Bayern AGM 2026, via EWN",
+      "value": "500K",
+      "text": "More members than *any other club* in the world.",
+      "source": "FC Bayern AGM 2026, bundesliga.com",
       "imagePrompt": "A huge sea of fans holding up scarves in a stadium at night, seen from behind, blurred and atmospheric",
       "image": "slide6.jpg"
     },
@@ -93,8 +93,8 @@
       "crest": "hsv",
       "label": "Hamburger SV",
       "value": "~75%",
-      "text": "held by HSV e.V. Kühne Holding: from 20.44% down to *under 10%.*",
-      "source": "hsv.de, ZDFheute, goldesel.de (2025–26)",
+      "text": "held by the members’ club, HSV e.V. Kühne Holding is down to *under 10%.*",
+      "source": "dpa, September 2026",
       "imagePrompt": "A foggy harbour at night with cranes and container ships, warm lights reflecting on the water, an empty football pitch on the pier",
       "image": "slide7.jpg"
     },
@@ -113,6 +113,6 @@
       "sub": "Tell us in the comments 👇"
     }
   ],
-  "caption": "Your club might not belong to who you think. 👀\nSaudi Arabia owns 85% of Newcastle. American owners run over half the Premier League. And at Bayern, the members own 75%, with 500,000+ of them. 🏟️\nSwipe to see who owns your favourite club ➡️\nWho owns YOUR club? Tell us below 👇",
+  "caption": "Your club might not belong to who you think. 👀\nSaudi Arabia owns around 85% of Newcastle. Over half of the Premier League clubs have American owners or lead investors. And at Bayern, 500,000 members own 70% of the club. 🏟️\nSwipe to see who owns your favourite club ➡️\nWho owns YOUR club? Tell us below 👇",
   "hashtags": "#football #footballbusiness #premierleague #bundesliga #newcastleunited #fcbayern #hsv #chelseafc #mancity #manutd #realmadrid #kickonomics"
 }

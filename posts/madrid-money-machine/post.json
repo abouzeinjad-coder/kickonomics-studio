@@ -30,9 +30,9 @@
           "amount": 594
         },
         {
-          "label": "Broadcasting* · 29%",
-          "value": "~€334M",
-          "amount": 334
+          "label": "Broadcasting · 29%",
+          "value": "€335M",
+          "amount": 335
         },
         {
           "label": "Matchday · 20%",
@@ -40,7 +40,6 @@
           "amount": 233
         }
       ],
-      "note": "*Calculated: total minus commercial and matchday.",
       "source": "Deloitte Football Money League 2026",
       "imagePrompt": "Three glowing gold bars of different heights on a white marble pedestal in an empty luxury stadium lounge",
       "image": "slide3.jpg"
@@ -60,7 +59,7 @@
       "crest": "realmadrid",
       "label": "Matchday · −6%",
       "value": "€233M",
-      "text": "Still the *2nd-highest* matchday income in Money League history.",
+      "text": "One fifth of all revenue comes from *home games* at the Bernabéu.",
       "source": "Deloitte Football Money League 2026",
       "imagePrompt": "A packed giant white football stadium at night seen from the top tier, fans as tiny lights, golden floodlights",
       "image": "slide5.jpg"
