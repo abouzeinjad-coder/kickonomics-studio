@@ -6,4 +6,4 @@ init(a){document.body.insertAdjacentHTML('beforeend','<span class="tk" id="t0">1
 tick(t,i,u,a){const T=i===0?0:i===1?cl((u-.3)/4.2)*8:8,R=[...document.querySelectorAll('#bs rect')],top=k=>1150-(k+1)*88;R.forEach((r,k)=>{const h=(k+1)*88*eo((T-k)/.7);r.setAttribute('y',1150-h);r.setAttribute('height',h)});
 const k=Math.min(7,Math.floor(T)),f=T>=8?1:T-k,x0=k?90+(k-1)*97:90,y0=k?top(k-1):1150,x=x0+(90+k*97-x0)*io(f),y=y0+(top(k)-y0)*io(f),h=T>0&&T<8?Math.sin(Math.PI*f)*85:0;
 const e=T>=8?Math.abs(Math.sin(t*3))*14:0;a.ball(x,y,h+e,48,-T*1.3,T*.8);const v=Math.round(T/8*25)*1000;
-const q=a.at(300,120);a.label('£'+(v?v.toLocaleString('en-GB'):'0'),540,745,cl(T*2));[['#t0',90],['#t1',769]].forEach(([s,X])=>{const p=a.at(X,1195);$(s).style.left=(p[0]-50)+'px';$(s).style.top=(p[1]-20)+'px'})}})</script>
+const q=a.at(300,120);a.label('£'+(v?v.toLocaleString('en-GB'):'0'),430,745,cl(T*2));[['#t0',90],['#t1',769]].forEach(([s,X])=>{const p=a.at(X,1195);$(s).style.left=(p[0]-50)+'px';$(s).style.top=(p[1]-20)+'px'})}})</script>
