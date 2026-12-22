@@ -77,7 +77,7 @@ function background(post, s, cover) {
 const templates = {
   cover: (p, s, n, t) => `${background(p, s, true)}<div class="inner"><div style="display:flex;flex-direction:column;gap:54px">${top(n, t, true)}
     <div style="display:flex;flex-direction:column;gap:28px"><div style="display:flex;align-items:center;justify-content:space-between">${`<span class="tag" style="align-self:center">${esc(s.tag)}</span>`}${badge(s.crest, 150)}</div><h1 style="font-size:${s.size || 112}px">${rich(s.title)}</h1><p class="sub">${rich(s.sub)}</p></div></div>
-    <div class="bottom" style="color:#E3EEE8;font-size:28px"><span>@thekickonomics</span><span style="font-weight:700;color:${C.cream}">Swipe →</span></div></div>`,
+    <div class="bottom" style="color:#E3EEE8;font-size:28px"><span>@thekickonomics${s.credit ? `<br><span style="font-size:18px;opacity:.85">${esc(s.credit)}</span>` : ''}</span><span style="font-weight:700;color:${C.cream}">Swipe →</span></div></div>`,
 
   stat: (p, s, n, t) => `${background(p, s)}<div class="inner${s.image ? ' photo' : ''}">${top(n, t)}
     <div style="display:flex;flex-direction:column;gap:30px">

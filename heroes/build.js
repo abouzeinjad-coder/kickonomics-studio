@@ -1,5 +1,6 @@
 // node heroes/build.js : renders posts/<id>/hero.jpg for the code-made covers (needs: npm i three esbuild)
 const { buildSync } = require('esbuild'), { chromium } = require('playwright'), path = require('path'), fs = require('fs');
+// kind 'gold' = lights only, used behind player cut-outs
 const jobs = { ronaldo: 'ronaldo-christmas-day', boxing: 'boxing-day-money' };
 (async () => {
   const js = buildSync({ entryPoints: [path.join(__dirname, 'scene.js')], bundle: true, write: false, nodePaths: [path.join(__dirname, '../node_modules')] }).outputFiles[0].text;

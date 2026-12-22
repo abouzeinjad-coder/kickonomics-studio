@@ -57,4 +57,5 @@ if (night) {
   for (let i = 0; i < 90; i++) { const y = R() * 8.2, w = (8.6 - y) * .62; dot((R() - .5) * 2 * w, y + .8, -6 - R() * 3, .22 + R() * .5, [0xf2b705, 0xffdf8a, 0x2fae7a][i % 3], .22 + R() * .35); }
   light(0xffe2a6, 260, -5, 8, 6, true); light(0x5fe0a8, 160, 7, 4, -3);
 }
+if (kind === 'gold') scene.children.filter(o => o.isMesh || o.isSprite && o.position.z > -5).forEach(o => { o.visible = false; });
 floor.receiveShadow = true; scene.add(floor); r.render(scene, cam); window.DONE = 1;
