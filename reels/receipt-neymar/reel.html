@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#06140f;color:#F5F3EC;font-family:Inter}
+#bg{position:absolute;inset:-60px;width:1200px;height:2040px;object-fit:cover}.sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,61,46,.92),rgba(11,61,46,.35) 27%,rgba(10,15,13,0) 40%,rgba(10,15,13,0) 62%,rgba(10,15,13,.93) 75%)}
+.brand{position:absolute;top:120px;left:84px;display:flex;align-items:center;gap:20px;font-weight:700;letter-spacing:.18em;font-size:28px;color:#F2B705}.brand div{width:84px;height:84px;border-radius:50%;overflow:hidden}.brand img{width:98px;margin:-7px;display:block}.brand em{font-style:normal;color:#F5F3EC;letter-spacing:.06em;opacity:.85}
+h1{position:absolute;left:84px;right:84px;top:236px;font:700 92px/1.04 'Space Grotesk';letter-spacing:-.03em}h1 b{color:#F2B705}
+#pl{position:absolute;filter:drop-shadow(0 0 50px rgba(242,183,5,.35))}
+#slot{position:absolute;left:44px;top:1400px;width:700px;height:56px;border-radius:28px;background:linear-gradient(#26332d,#0a0f0d);box-shadow:0 14px 40px rgba(0,0,0,.6),inset 0 0 0 3px rgba(242,183,5,.5)}#slot:after{content:'';position:absolute;left:36px;right:36px;top:24px;height:10px;border-radius:5px;background:#000}
+#clip{position:absolute;left:0;top:300px;width:1080px;height:1130px;overflow:hidden}
+#rc{position:absolute;left:80px;width:628px;background:#FBF8EF;color:#16201b;padding:56px 38px 60px;font-family:'JetBrains Mono';box-shadow:0 30px 70px rgba(0,0,0,.55);clip-path:polygon(0% 22px,4% 0,8% 22px,12% 0,16% 22px,20% 0,24% 22px,28% 0,32% 22px,36% 0,40% 22px,44% 0,48% 22px,52% 0,56% 22px,60% 0,64% 22px,68% 0,72% 22px,76% 0,80% 22px,84% 0,88% 22px,92% 0,96% 22px,100% 0,100% 100%,0 100%)}
+#rc .c{text-align:center}.shop{font-size:44px;font-weight:700}.sm{font-size:25px;margin-top:6px}.d{border-top:4px dashed #16201b;margin:24px 0}.l{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:36px}.n{font-size:22px;margin:2px 0 20px;opacity:.75}.tot{font-size:44px}.tot span:last-child{font-size:64px;background:#F2B705;padding:0 12px}.bar{height:74px;margin-top:22px;background:repeating-linear-gradient(90deg,#16201b 0 5px,transparent 5px 9px,#16201b 9px 11px,transparent 11px 18px,#16201b 18px 26px,transparent 26px 30px)}
+#cta{position:absolute;left:0;right:0;top:0;padding:270px 84px}#cta p{font:700 66px/1.15 'Space Grotesk';margin-top:30px}#cta p.f{font:700 44px Inter;color:#CFE3D8}#cta h2{font:700 118px/1.02 'Space Grotesk';letter-spacing:-.03em}#cta b{color:#F2B705}
+.src{position:absolute;left:84px;width:790px;bottom:335px;font-size:21px;line-height:1.35;color:#CFE3D8;text-shadow:0 0 12px #000,0 0 4px #000}</style>
+<body><img id="bg" src="../../assets/cover-lights/hero.jpg"><img id="pl" src="player.png"><div class="sh"></div>
+<h1 id="h"></h1><div id="clip"><div id="rc"><p class="c shop">THE RECEIPT</p><p class="c sm">KICKONOMICS · No. 001</p><p class="c sm">PARIS, AUGUST 2017</p><div class="d"></div>
+<div class="l"><span>1x NEYMAR</span><span>€222.0M</span></div><p class="n">release clause, paid to Barcelona</p>
+<div class="l"><span>5x SALARY</span><span>€216.7M</span></div><p class="n">€43.3M a year, before tax</p>
+<div class="l"><span>AGENT FEES</span><span>€10.7M</span></div><p class="n">his father and Pini Zahavi</p>
+<div class="d"></div><div class="l tot"><span>TOTAL</span><span id="tot"></span></div><div class="bar"></div><p class="c sm" style="margin-top:14px">NO REFUNDS. THANK YOU!</p></div></div><div id="slot"></div>
+<div id="cta"><h2>Was he <b>worth it?</b></h2><p>Yes or no? 👇</p><p class="f">Whose receipt is next? Follow @thekickonomics</p></div>
+<div class="brand"><div><img src="../../assets/logo.png"></div><span>KICKONOMICS</span></div>
+<p class="src">Reported figures from the original five-year contract, not club accounts. Total: own calculation. Sources: El Mundo, Football Leaks / Mediapart. Photo: Antoine Dellenbach, CC BY-SA 2.0, edited</p>
+<script>const DURATION=16.5,$=q=>document.querySelector(q),cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-(1-cl(x))**3;
+// receipt height revealed (px) at each time; printing happens in short jerks
+let K;function measure(){const y=q=>q.offsetTop+q.offsetHeight+32,N=[...document.querySelectorAll(".n")],h0=y(document.querySelectorAll(".d")[0]),HH=$("#rc").offsetHeight;K=[[0,h0-60],[.5,h0-60],[.9,h0],[2.4,h0],[2.9,y(N[0])],[5,y(N[0])],[5.5,y(N[1])],[7.6,y(N[1])],[8.1,y(N[2])],[10.2,y(N[2])],[11,HH-10],[99,HH-10]];}
+const T=[[0,'€222M was only the <b>price tag.</b>'],[2.4,'What Neymar <b>really</b> cost PSG'],[10.2,'The bill was <b>double.</b>']];
+function seek(t){measure();let i=K.findIndex((k,j)=>K[j+1]&&t<K[j+1][0]);if(i<0)i=K.length-2;const a=K[i],b=K[i+1];let p=cl((t-a[0])/(b[0]-a[0]));const mv=a[1]!==b[1];p=mv?Math.floor(p*9+1e-6)/9+Math.min(1,(p*9%1)*2.2)/9:p;const h=a[1]+(b[1]-a[1])*cl(p);
+$('#rc').style.top=(1130-h)+'px';const sx=mv?Math.sin(t*140)*3:0;$('#slot').style.transform=`translateX(${sx}px)`;$('#rc').style.transform=`translateX(${sx*.6}px) rotate(${Math.sin(t*1.3)*.25}deg)`;$('#rc').style.transformOrigin='50% 100%';
+const q=T.filter(x=>t>=x[0]).pop();$('#h').innerHTML=q[1];const u=q[0]?eo((t-q[0])/.22):1;$('#h').style.transform=`scale(${1.15-.15*u})`;$('#h').style.opacity=u;$('#h').style.transformOrigin='0 50%';
+$('#tot').textContent='€'+Math.round(449*eo((t-11)/.8))+'M';
+$('#bg').style.transform=`translateY(${-t*3}px)`;
+const c=eo((t-13.4)/.35);$('#cta').style.opacity=c;$('#cta').style.transform=`translateY(${(1-c)*60}px)`;$('#slot').style.opacity=$('#clip').style.opacity=1-c;$('#h').style.visibility=c>0?'hidden':'visible';
+const w=(760+t*3)*(1+.1*c);$('#pl').style.width=w+'px';$('#pl').style.left=(560-t*2-420*c)+'px';$('#pl').style.top=(690-t*2+30*c)+'px'}seek(0)</script>

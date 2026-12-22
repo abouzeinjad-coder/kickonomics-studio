@@ -11,7 +11,7 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'reel-')), out = path.join(__d
     for (let f = k; f < frames; f += N) { await p.evaluate(t => seek(t), f / FPS); await p.screenshot({ path: path.join(tmp, String(f).padStart(5, '0') + '.jpg'), type: 'jpeg', quality: 93 }); }
   }));
   await b.close();
-  execFileSync('python3', [path.join(__dirname, 'beat.py'), path.join(tmp, 'a.wav'), String(total / FPS), fs.readFileSync(path.join(dir, 'cuts.txt'), 'utf8').trim()]);
+  execFileSync('python3', [path.join(__dirname, 'beat.py'), path.join(tmp, 'a.wav'), String(total / FPS), fs.readFileSync(path.join(dir, 'cuts.txt'), 'utf8').trim(), path.join(dir, 'sfx.txt')]);
   const mp4 = path.join(out, id + '.mp4');
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(tmp, '%05d.jpg'), '-i', path.join(tmp, 'a.wav'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-shortest', '-movflags', '+faststart', mp4]);
   fs.rmSync(tmp, { recursive: true }); console.log('✓', mp4, total, 'frames');

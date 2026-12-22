@@ -21,5 +21,13 @@ for c in cuts[1:]:
     m=int(.45*R);u=np.linspace(0,1,m);w=np.diff(rng.normal(size=m+1));add(c-.45,w*u**3,.16)
 x,e=env(.45,10);ding=(np.sin(2*np.pi*1568*x)+.6*np.sin(2*np.pi*2349*x))*e
 for i in range(int(T)): add(i,ding,.11);add(i+.07,ding,.07)
+# optional sound effects from sfx.txt: "print start end" or "ring start end"
+import os
+if len(sys.argv)>4 and os.path.exists(sys.argv[4]):
+    for l in open(sys.argv[4]):
+        k,t0,t1=l.split();t0,t1=float(t0),float(t1);x=np.arange(int((t1-t0)*R))/R
+        if k=='print': z=np.diff(rng.normal(size=len(x)+1))*(.35+.65*(np.sin(2*np.pi*38*x)>0))+.5*np.sign(np.sin(2*np.pi*190*x));g=.16
+        else: z=(np.sin(2*np.pi*1320*x)+np.sin(2*np.pi*1650*x))*(.5+.5*np.sign(np.sin(2*np.pi*22*x)));g=.2
+        r=min(400,len(x)//4);z[:r]*=np.linspace(0,1,r);z[-r:]*=np.linspace(1,0,r);add(t0,z,g)
 f=int(.6*R);a[-f:]*=np.linspace(1,0,f);a=np.tanh(a*1.1);a=a/np.abs(a).max()*.8
 w=wave.open(out,'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(R);w.writeframes((a*32767).astype('<i2').tobytes())
