@@ -1,15 +1,15 @@
 {
   "hero": "hero.jpg", "heroPos": "50% 50%",
   "slides": [
-    {"type":"cover","tag":"TV MONEY","title":"What is one *Boxing Day match* worth?","size":100,"sub":"Seven Premier League games. Here is the money."},
+    {"type":"cover","crest":"premierleague","tag":"TV MONEY","title":"What is one *Boxing Day match* worth?","size":100,"sub":"Seven Premier League games. Here is the money."},
     {"type":"list","title":"Live on UK TV *today*","source":"liverpoolfc.com, Sky, press listings, December 2026","rows":[
       {"crest":"astonvilla","kicker":"12:30 UK · TNT SPORTS","name":"Aston Villa v Leeds","detail":"13:30 in Germany"},
       {"crest":"hull","kicker":"17:30 UK · SKY SPORTS","name":"Hull City v Liverpool","detail":"18:30 in Germany"},
       {"crest":"newcastle","kicker":"20:00 UK · SKY SPORTS","name":"Newcastle v Man City","detail":"21:00 in Germany"}]},
-    {"type":"stat","label":"UK TV deal · 2025 to 2029","value":"£6.7BN","text":"What Sky and TNT Sports pay for *four seasons.*","source":"Premier League, December 2023"},
-    {"type":"stat","label":"Per live match in the UK","value":"~£6M","text":"£6.7bn, 4 seasons, up to *270 live games* a season.","source":"Own calculation, based on Premier League figures"},
-    {"type":"stat","label":"Paid to the 20 clubs · 2025/26","value":"£3.14BN","size":210,"text":"UK TV, international TV and league sponsors. *A record.*","source":"The Esk, Premier League central payments 2025/26"},
-    {"type":"bars","title":"Even last place *gets rich*","bars":[{"label":"Arsenal · 1st in 2025/26","value":"~£198M","amount":198},{"label":"Wolves · 20th in 2025/26","value":"~£117M","amount":117}],"source":"Premier League central payments 2025/26, via press reports"},
+    {"type":"stat","crest":"premierleague","label":"UK TV deal · 2025 to 2029","value":"£6.7BN","text":"What Sky and TNT Sports pay for *four seasons.*","source":"Premier League, December 2023"},
+    {"type":"stat","crest":"premierleague","label":"Per live match in the UK","value":"~£6M","text":"£6.7bn, 4 seasons, up to *270 live games* a season.","source":"Own calculation, based on Premier League figures"},
+    {"type":"stat","crest":"premierleague","label":"Paid to the 20 clubs · 2025/26","value":"£3.14BN","size":210,"text":"UK TV, international TV and league sponsors. *A record.*","source":"The Esk, Premier League central payments 2025/26"},
+    {"type":"bars","crest":"premierleague","title":"Even last place *gets rich*","bars":[{"label":"Arsenal · 1st in 2025/26","value":"~£198M","amount":198},{"label":"Wolves · 20th in 2025/26","value":"~£117M","amount":117}],"source":"Premier League central payments 2025/26, via press reports"},
     {"type":"cta","title":"Which match will *you watch?*","crests":["astonvilla","hull","liverpool","newcastle","mancity"],"sub":"Tell us in the comments 👇"}
   ],
   "caption": "Boxing Day football is back. ⚽🎁\nSeven Premier League matches today, three of them live on UK TV. One live match is worth around £6M in UK TV money. 📺\nSwipe to see where the money goes ➡️\nWhich match will you watch? 👇",
