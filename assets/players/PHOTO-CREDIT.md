@@ -1,0 +1,14 @@
+Cut-outs from Wikimedia Commons photos, backgrounds removed. Adapted CC BY-SA files stay under their licence.
+- ronaldo.png: Mehrdad Esfahani / SNN, Attribution, https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_with_Al_Nassr,_19_September_2023_-_83.jpg
+- enzo.png: Lazaric12, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Enzo_Fern%C3%A1ndez.jpg
+- haaland.png: Jahrenvisuals, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Erling_Braut_Haaland_Norway.jpg
+- antony.png: Ardfern, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Antony_2022.jpg
+- maguire.png: Ardfern, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Harry_Maguire_2021.jpg
+- vandijk.png: Timmy96, CC0, https://commons.wikimedia.org/wiki/File:Virgil_van_Dijk_06042025_(1).jpg
+- bellingham.png: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Panama_27_June_26-160_(cropped).jpg
+- lukaku.png: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Romelu_Lukaku_Belgium_v_USA_6_July_2026-038.jpg
+- rice.png: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Declan_Rice_England_v_Ghana_23_June_2026-150_(cropped).jpg
+- pepe.png: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nicolas_Pepe_Cote_D'Ivoire_v_Ecuador_14_June_2026-30.jpg
+- debruyne.png: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_Belgium_v_USA_6_July_2026-034.jpg
+- yamal.png: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-144_(cropped).jpg
+- shearer.png: Kev North, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Alan_Shearer_1998.jpg

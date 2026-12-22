@@ -1,0 +1,1 @@
+haaland: Jahrenvisuals, CC BY 4.0. Backgrounds removed. Sources: assets/players/PHOTO-CREDIT.md. Reels that use CC BY-SA photos are shared under CC BY-SA 4.0. Club crests are trademarks of their owners.
