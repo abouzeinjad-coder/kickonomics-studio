@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../engine.css">
+<style>.src{text-shadow:0 0 10px #000,0 0 4px #000,0 0 4px #000}.bar{margin-top:30px}.bar p{font-size:36px;font-weight:700;margin-bottom:10px}.bar div{display:flex;align-items:center;gap:20px}.bar i{height:110px;border-radius:16px;background:#9FC2B2}.bar.n i{background:#F2B705}.bar span{font:700 74px 'Space Grotesk'}.bar.n span{color:#F2B705}.yr{display:inline-block;background:#F2B705;color:#0A0F0D;font:700 60px 'Space Grotesk';border-radius:18px;padding:6px 26px;margin-bottom:26px}</style>
+<body data-bg="../../assets/cover-stadium/hero.jpg" data-pl="../../assets/shirts/united82.png" data-sym="£">
+<div class="sc"><span class="yr">1982</span><p class="k">Man United's first shirt<br>sponsor pays per year:</p><p class="v">£250K</p></div>
+<div class="sc"><span class="yr">TODAY</span><p class="k">The front of the same shirt,<br>per year:</p><p class="v" id="a"></p></div>
+<div class="sc"><h1 style="font-size:112px"><b>240 times</b> more.</h1><div class="bar"><p>1982 · PER YEAR</p><div><i data-m="0.25"></i><span></span></div></div><div class="bar n"><p>TODAY · PER YEAR</p><div><i data-m="60"></i><span></span></div></div></div>
+<div class="sc"><p class="k">The whole first deal, £500K for<br>two years, would buy you today:</p><p class="v">3 days</p></div>
+<div class="sc"><h1 style="font-size:112px">A shirt with <b>no sponsor?</b></h1><p class="t">Would you buy it? 👇</p><p class="k f">Follow @thekickonomics</p></div>
+<p class="src">Front-of-shirt deals: Sharp, £500K for two years from 1982; Snapdragon, reported at about £60M a year, not confirmed by the club. Not adjusted for inflation. Sources: United Kits, Sportskeeda. Shirts: our own illustrations</p>
+<script src="../engine.js"></script><script>const D='../../assets/shirts/';
+document.querySelector('#pl').insertAdjacentHTML('afterend',`<img id="p2" src="${D}united26.png" style="position:absolute;filter:drop-shadow(0 0 50px rgba(242,183,5,.4))">`);
+reel({duration:16,cuts:[0,3,6,9.5,12.8],coins:[.12,1,.3,.8,.6],cam:[[640,220,775,670,205,760],[100,2000,2000,100,2000,2000],[500,30,930,520,20,920],[100,2000,2000,100,2000,2000],[500,30,900,520,20,890]],
+tick(t,i,u){const e=document.querySelector('#p2');e.style.display=i?'block':'none';const b=i===1||i===3,w=b?640+u*10:500+u*6;e.style.width=w+'px';e.style.left=(b?220-u*5:540-u*3)+'px';e.style.top=(b?790:i===2?930:900)-u*3+'px';
+if(i===1)$('#a').textContent='£'+Math.round(60*eo(u/.7))+'M';if(i===2)A('.bar').forEach(b=>{const m=+b.querySelector('i').dataset.m,v=Math.min(m,60*cl((u-.3)/1.8));b.querySelector('i').style.width=Math.max(6,v/60*620)+'px';b.querySelector('span').textContent=m<1?'£'+Math.round(v*1000)+'K':'£'+Math.round(v)+'M'})}})</script>
