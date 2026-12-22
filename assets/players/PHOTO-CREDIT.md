@@ -12,3 +12,4 @@ Cut-outs from Wikimedia Commons photos, backgrounds removed. Adapted CC BY-SA fi
 - debruyne.png: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_Belgium_v_USA_6_July_2026-034.jpg
 - yamal.png: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-144_(cropped).jpg
 - shearer.png: Kev North, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Alan_Shearer_1998.jpg
+- neymar.png: Antoine Dellenbach, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Neymar_Jr_presentation_-_Press_conference_for_PSG_001.jpg
