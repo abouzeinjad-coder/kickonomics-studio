@@ -16,5 +16,10 @@ for i in range(int(T/b)):
     x,e=env(b,5);add(i*b+b/2,np.sin(2*np.pi*[55,55,65.4,49][(i//4)%4]*x)*e,.28)
 for i in range(int(T*10)): add(i/10,tick,.05)
 for c in cuts: add(c,hit,.7)
+# rising noise into every cut, coin 'ding' once a second
+for c in cuts[1:]:
+    m=int(.45*R);u=np.linspace(0,1,m);w=np.diff(rng.normal(size=m+1));add(c-.45,w*u**3,.16)
+x,e=env(.45,10);ding=(np.sin(2*np.pi*1568*x)+.6*np.sin(2*np.pi*2349*x))*e
+for i in range(int(T)): add(i,ding,.11);add(i+.07,ding,.07)
 f=int(.6*R);a[-f:]*=np.linspace(1,0,f);a=np.tanh(a*1.1);a=a/np.abs(a).max()*.8
 w=wave.open(out,'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(R);w.writeframes((a*32767).astype('<i2').tobytes())
