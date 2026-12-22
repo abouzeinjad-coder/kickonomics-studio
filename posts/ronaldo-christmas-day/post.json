@@ -1,0 +1,14 @@
+{
+  "hero": "hero.jpg", "heroPos": "50% 50%",
+  "slides": [
+    {"type":"cover","tag":"PLAYER MONEY","title":"What Ronaldo earns on *Christmas Day*","size":92,"sub":"You unwrap presents. His money keeps coming in."},
+    {"type":"stat","label":"Cristiano Ronaldo · 2026/27","value":"$300M","text":"Estimated earnings before tax. *No footballer* makes more.","source":"Forbes, October 2026 (estimate)"},
+    {"type":"bars","title":"Where the *$300M* comes from","bars":[{"label":"Al Nassr contract","value":"$250M","amount":250},{"label":"Sponsors & business","value":"$50M","amount":50}],"source":"Forbes, October 2026 (estimate)"},
+    {"type":"stat","label":"25 December · 24 hours","value":"$822K","text":"That is *one single day.* $300M split over 365 days.","source":"Own calculation, based on Forbes, October 2026"},
+    {"type":"stat","label":"Every 60 seconds","value":"$571","text":"By the end of a two-hour Christmas dinner: *$68,000.*","source":"Own calculation, based on Forbes, October 2026"},
+    {"type":"bars","title":"Christmas Day *top 3*","bars":[{"label":"Cristiano Ronaldo","value":"~$822K","amount":822},{"label":"Lionel Messi","value":"~$397K","amount":397},{"label":"Kylian Mbappé","value":"~$274K","amount":274}],"note":"Yearly estimates of $300M, $145M and $100M, divided by 365.","source":"Own calculation, based on Forbes, October 2026"},
+    {"type":"cta","title":"What would you do with *one Ronaldo day?*","sub":"Tell us in the comments 👇"}
+  ],
+  "caption": "Merry Christmas! 🎄 While you unwrap presents, Cristiano Ronaldo makes around $822,000. Today alone. 💰\nThat's Forbes' $300M estimate for this season, split over 365 days.\nSwipe to see what he makes per minute ➡️\nWhat would you do with one Ronaldo day? 👇",
+  "hashtags": "#cristianoronaldo #cr7 #ronaldo #alnassr #messi #mbappe #football #footballbusiness #christmas #kickonomics"
+}

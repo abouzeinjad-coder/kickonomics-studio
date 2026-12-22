@@ -1,0 +1,13 @@
+// node heroes/build.js : renders posts/<id>/hero.jpg for the code-made covers (needs: npm i three esbuild)
+const { buildSync } = require('esbuild'), { chromium } = require('playwright'), path = require('path'), fs = require('fs');
+const jobs = { ronaldo: 'ronaldo-christmas-day', boxing: 'boxing-day-money' };
+(async () => {
+  const js = buildSync({ entryPoints: [path.join(__dirname, 'scene.js')], bundle: true, write: false, nodePaths: [path.join(__dirname, '../node_modules')] }).outputFiles[0].text;
+  const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+  await Promise.all(Object.entries(jobs).map(async ([k, id]) => {
+    const p = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1.5 }); p.on('pageerror', e => console.error(k, e.message));
+    await p.setContent('<style>*{margin:0}</style><body></body>'); await p.evaluate(k => { window.SCENE = k; }, k); await p.addScriptTag({ content: js });
+    await p.waitForFunction('window.DONE', null, { timeout: 100000 });
+    const dir = path.join(__dirname, '../posts', id); fs.mkdirSync(dir, { recursive: true }); await p.screenshot({ path: path.join(dir, 'hero.jpg'), type: 'jpeg', quality: 92 }); console.log('✓', id);
+  })); await b.close();
+})();

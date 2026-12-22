@@ -1,0 +1,24 @@
+{
+  "name": "kickonomics-studio",
+  "version": "1.0.0",
+  "description": "Renders the Instagram carousels for [@thekickonomics](https://www.instagram.com/thekickonomics).",
+  "main": "render.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abouzeinjad-coder/kickonomics-studio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abouzeinjad-coder/kickonomics-studio/issues"
+  },
+  "homepage": "https://github.com/abouzeinjad-coder/kickonomics-studio#readme",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
