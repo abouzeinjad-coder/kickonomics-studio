@@ -1,4 +1,4 @@
-# morning.py out.wav seconds "cuts" : calm original morning music made in code (soft keys, brushed beat, ball kick on each cut), no licensed music
+# legend.py out.wav seconds "cuts" : calm original morning music made in code (soft keys, brushed beat, ball kick on each cut), no licensed music
 import sys,wave,numpy as np
 out,T,cuts=sys.argv[1],float(sys.argv[2]),[float(x) for x in sys.argv[3].split(',')]
 R=48000;n=int(T*R);a=np.zeros(n);rng=np.random.default_rng(8)

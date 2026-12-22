@@ -1,6 +1,0 @@
-<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../pitch.css"><body><script src="../pitch.js"></script><script>
-pitch({duration:15,cuts:[0,3,7.2,11.4],lines:['Where does a club\'s <b>money go?</b>','Premier League: most goes on <b>wages.</b>','One league <b>below?</b>','Would you buy a club? 👇<small>New one tomorrow at 8</small>'],
-src:'Wages as a share of club revenue, 2024/25 (all staff). Second league: Championship. Source: Deloitte Annual Review of Football Finance 2026, via Football Business News',
-svg:'<defs><linearGradient id="go" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#B98A00"/><stop offset="1" stop-color="#FFD03A"/></linearGradient></defs><rect id="f" width="860" fill="url(#go)" opacity=".88"/><rect id="fl" width="860" height="8" fill="#fff"/>',
-tick(t,i,u,a){const v=i===0?0:i===1?65*io((u-.4)/1.8):i===2?65+31*io((u-.5)/1.6):96,y=1240*(1-v/100);$('#f').setAttribute('y',y);$('#f').setAttribute('height',1240-y);$('#fl').setAttribute('y',y-4);$('#fl').style.opacity=v?1:0;
-const x=430+(i?0:Math.sin(t*1.5)*40),b=a.ball(x,Math.min(1190,y),0,62,-v*.32,i?0:Math.sin(t*1.5)*.6);a.label(Math.round(v)+'%',540,b[1]+b[2]+(v>80?70:46),cl(v/5))}})</script>
