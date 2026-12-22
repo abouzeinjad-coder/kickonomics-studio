@@ -1,0 +1,1 @@
+haaland: Jahrenvisuals, CC BY 4.0. rice: Bryan Berlin, CC BY-SA 4.0. maguire: Ardfern, CC BY-SA 4.0. vandijk: Timmy96, CC0. enzo: Lazaric12, CC BY-SA 4.0. Backgrounds removed. Reel shared under CC BY-SA 4.0. Sources: assets/players/PHOTO-CREDIT.md. Shirts: own illustrations.
