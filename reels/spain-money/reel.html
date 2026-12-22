@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../engine.css">
+<style>#pl{filter:none;-webkit-mask-image:linear-gradient(180deg,transparent,#000 22%);mask-image:linear-gradient(180deg,transparent,#000 22%)}
+#sh{background:linear-gradient(180deg,rgba(11,61,46,.97),rgba(11,61,46,.9) 34%,rgba(11,61,46,.35) 45%,rgba(10,15,13,0) 53%,rgba(10,15,13,0) 66%,rgba(10,15,13,.94) 84%)}
+.r{margin-top:16px;display:flex;align-items:center;gap:20px}.r img{width:92px;height:92px;border-radius:50%}.r i{height:84px;border-radius:12px;background:#9FC2B2}.r span{font:700 56px 'Space Grotesk';font-variant-numeric:tabular-nums}.r.n i{background:#F2B705}.r.n span{color:#F2B705}</style>
+<body data-bg="../../assets/cover-lights/hero.jpg" data-pl="photo.jpg" data-sym="$">
+<div class="sc"><h1>How much is <b>this trophy</b> worth?</h1><p class="t" style="font-size:62px">World Cup 2026, in cash</p></div>
+<div class="sc"><p class="k">Spain's prize money</p><p class="v" id="a"></p><p class="t">The <b>federation</b> gets it.</p></div>
+<div class="sc"><p class="k">What the top four got</p><div class="r n"><img src="../../assets/crests/flag-spain.png"><i data-m="51"></i><span></span></div><div class="r"><img src="../../assets/crests/flag-argentina.png"><i data-m="34"></i><span></span></div><div class="r"><img src="../../assets/crests/flag-england.png"><i data-m="30"></i><span></span></div><div class="r"><img src="../../assets/crests/flag-france.png"><i data-m="28"></i><span></span></div></div>
+<div class="sc"><p class="k">Reported bonus per player</p><p class="v" id="b" style="font-size:236px"></p><p class="t">Before <b>tax.</b></p></div>
+<div class="sc"><p class="k">Ronaldo makes $51M in about</p><p class="v" id="c" style="font-size:230px"></p><p class="t">Without <b>the trophy.</b></p></div>
+<div class="sc"><h1>Should players <b>get more?</b></h1><p class="t">Yes or no? 👇</p><p class="k f">Follow @thekickonomics</p></div>
+<p class="src">Some reports say $50M. Sources: CNBC, Fortune, Elbotola; Ronaldo: own calculation from Forbes estimate. Photo: Bryan Berlin, CC BY-SA 4.0, edited</p>
+<script src="../engine.js"></script><script>reel({duration:16.5,cuts:[0,2.5,5,8.5,11,13.5],coins:[.15,.6,.25,.6,.6,.8],
+cam:[[2700,-900,190,3150,-1140,20],[2350,-710,360,2150,-610,420],[2150,-560,400,2350,-670,340],[2700,-720,150,2500,-640,240],[2250,-650,370,2450,-760,300],[2900,-1010,110,2300,-690,350]],
+tick(t,i,u){if(i===1)$('#a').textContent='$'+Math.round(51*eo(u/.7))+'M';if(i===3)$('#b').textContent='€'+Math.round(755*eo(u/.7))+'K';if(i===4)$('#c').textContent=Math.round(62*eo(u/.9))+' days';
+if(i===2)A('.r').forEach((r,n)=>{const b=r.querySelector('i'),p=eo((u-.15-n*.3)/.8);b.style.width=b.dataset.m/51*560*p+'px';r.querySelector('span').textContent='$'+Math.round(b.dataset.m*p)+'M'})}})</script>

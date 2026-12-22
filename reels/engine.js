@@ -1,6 +1,6 @@
 // Shared reel engine. reel({ duration, cuts, cam:[[w,x,y,w2,x2,y2]...], coins:[0..1 per scene], tick(t,i,u) }) ; build.js then calls seek(t) for every frame.
 const $=q=>document.querySelector(q),A=q=>[...document.querySelectorAll(q)],cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-(1-cl(x))**3;let DURATION,seek;
-document.body.insertAdjacentHTML('afterbegin','<div id="cam"><img id="bg" src="'+(document.body.dataset.bg)+'"><canvas id="cb" width="1080" height="1920"></canvas><img id="pl" src="player.png"><canvas id="cf" width="1080" height="1920"></canvas></div><div id="sh"></div><div class="brand"><div><img src="../../assets/logo.png"></div>KICKONOMICS</div>');
+document.body.insertAdjacentHTML('afterbegin','<div id="cam"><img id="bg" src="'+(document.body.dataset.bg)+'"><canvas id="cb" width="1080" height="1920"></canvas><img id="pl" src="'+(document.body.dataset.pl||'player.png')+'"><canvas id="cf" width="1080" height="1920"></canvas></div><div id="sh"></div><div class="brand"><div><img src="../../assets/logo.png"></div>KICKONOMICS</div>');
 document.body.insertAdjacentHTML('beforeend','<div id="fl"></div>');
 function reel({duration,cuts,cam,coins,tick}){DURATION=duration;let sd=5;const R=()=>(sd=sd*16807%2147483647)/2147483647,sym=document.body.dataset.sym||'£';
 const cs=[...Array(70)].map((_,i)=>({x:R()*1080,y:R()*2300,v:420+R()*520,s:16+R()*30,w:2+R()*5,p:R()*6,q:R()*6,f:i%5==0}));
