@@ -1,0 +1,101 @@
+{
+ "hero": "hero.jpg",
+ "heroPos": "50% 50%",
+ "slides": [
+  {
+   "type": "cover",
+   "image": "cover.jpg",
+   "tag": "TRANSFER RECORD",
+   "title": "The record *nobody* can break",
+   "size": 100,
+   "sub": "Nine years later, it is still number one.",
+   "crest": "psg"
+  },
+  {
+   "type": "stat",
+   "label": "Barcelona to PSG · 2017",
+   "value": "€222M",
+   "text": "PSG paid *the release clause* for Neymar.",
+   "source": "Guinness World Records",
+   "crest": "psg"
+  },
+  {
+   "type": "bars",
+   "title": "It *doubled* the old record",
+   "bars": [
+    {
+     "label": "Paul Pogba · 2016",
+     "value": "€105M",
+     "amount": 105
+    },
+    {
+     "label": "Neymar · 2017",
+     "value": "€222M",
+     "amount": 222
+    }
+   ],
+   "source": "Guinness World Records"
+  },
+  {
+   "type": "bars",
+   "title": "Still *miles ahead*",
+   "bars": [
+    {
+     "label": "Neymar · 2017",
+     "value": "€222M",
+     "amount": 222
+    },
+    {
+     "label": "Kylian Mbappé · 2018",
+     "value": "€180M",
+     "amount": 180
+    },
+    {
+     "label": "Enzo Fernández · 2026",
+     "value": "€145M",
+     "amount": 145
+    }
+   ],
+   "source": "FootballTransfers, November 2026",
+   "note": "The two biggest fees ever, and the biggest fee of summer 2026."
+  },
+  {
+   "type": "stat",
+   "label": "Per match for PSG",
+   "value": "€1.3M",
+   "text": "€222M split over *173 games.* He scored 118 goals.",
+   "source": "Own calculation, based on Al Jazeera",
+   "crest": "psg"
+  },
+  {
+   "type": "list",
+   "title": "In *and out*",
+   "source": "Guinness World Records, ESPN, 2023",
+   "rows": [
+    {
+     "crest": "barcelona",
+     "kicker": "2017 · PSG PAY",
+     "name": "€222M",
+     "detail": "Neymar arrives from Barcelona"
+    },
+    {
+     "crest": "psg",
+     "kicker": "2023 · PSG RECEIVE",
+     "name": "~€90M",
+     "detail": "Neymar leaves for Al Hilal"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Who breaks *the record* first?",
+   "crests": [
+    "barcelona",
+    "psg"
+   ],
+   "sub": "Tell us in the comments 👇"
+  }
+ ],
+ "caption": "€222M. Nine years later, it is still the most expensive transfer ever. 🤯\nPSG paid Neymar's release clause in 2017 and more than doubled the old record.\nSwipe to see what every match cost ➡️\nWhich player breaks it first? 👇",
+ "hashtags": "#neymar #neymarjr #psg #fcbarcelona #mbappe #transferrecord #transfernews #football #footballbusiness #kickonomics"
+}

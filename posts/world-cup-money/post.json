@@ -1,0 +1,99 @@
+{
+ "hero": "hero.jpg",
+ "heroPos": "50% 50%",
+ "slides": [
+  {
+   "type": "cover",
+   "image": "cover.jpg",
+   "tag": "WORLD CUP MONEY",
+   "title": "What Spain *really won*",
+   "size": 104,
+   "sub": "The trophy is priceless. The prize money is not.",
+   "crest": "flag-spain"
+  },
+  {
+   "type": "stat",
+   "label": "World champions 2026",
+   "value": "$51M",
+   "text": "FIFA prize money for *Spain.* It goes to the federation.",
+   "source": "CNBC, July 2026",
+   "crest": "flag-spain"
+  },
+  {
+   "type": "bars",
+   "title": "What the *top four* got",
+   "bars": [
+    {
+     "label": "Spain · winners",
+     "value": "$51M",
+     "amount": 51
+    },
+    {
+     "label": "Argentina · runners-up",
+     "value": "$34M",
+     "amount": 34
+    },
+    {
+     "label": "England · third",
+     "value": "$30M",
+     "amount": 30
+    },
+    {
+     "label": "France · fourth",
+     "value": "$28M",
+     "amount": 28
+    }
+   ],
+   "source": "Vanguard, CNBC, July 2026",
+   "note": "Some reports list each amount $1M lower."
+  },
+  {
+   "type": "stat",
+   "label": "Per Spanish player",
+   "value": "~€755K",
+   "text": "Reported bonus for winning it all, *before tax.*",
+   "source": "Elbotola, The Hawk, July 2026",
+   "crest": "flag-spain",
+   "size": 200
+  },
+  {
+   "type": "stat",
+   "label": "Every one of the 48 teams",
+   "value": "$12.5M",
+   "text": "The *minimum* for qualifying. Even with zero wins.",
+   "source": "Fortune, CNBC, 2026",
+   "size": 220
+  },
+  {
+   "type": "bars",
+   "title": "The pot *almost doubled*",
+   "bars": [
+    {
+     "label": "World Cup 2022 · 32 teams",
+     "value": "$440M",
+     "amount": 440
+    },
+    {
+     "label": "World Cup 2026 · 48 teams",
+     "value": "$871M",
+     "amount": 871
+    }
+   ],
+   "source": "NBC, Fortune",
+   "note": "2026 includes money for preparation and qualifying."
+  },
+  {
+   "type": "cta",
+   "title": "Should players get *a bigger share?*",
+   "crests": [
+    "flag-spain",
+    "flag-argentina",
+    "flag-england",
+    "flag-france"
+   ],
+   "sub": "Tell us in the comments 👇"
+  }
+ ],
+ "caption": "Spain won the World Cup. And $51M. 🏆💰\nThe money goes to the federation. Each player reportedly got around €755,000 before tax.\nSwipe to see what every team took home ➡️\nShould players get a bigger share? 👇",
+ "hashtags": "#worldcup2026 #spain #laroja #argentina #england #france #fifa #football #footballbusiness #kickonomics"
+}

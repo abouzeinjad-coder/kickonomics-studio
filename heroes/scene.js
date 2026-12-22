@@ -6,7 +6,7 @@ let seed = 7; const R = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 r.setPixelRatio(1.5); r.setSize(W, H); r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.05;
 r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap; document.body.appendChild(r.domElement);
-const scene = new THREE.Scene(); const night = kind === 'boxing';
+const scene = new THREE.Scene(); const night = kind === 'boxing' || kind === 'stadium';
 scene.background = new THREE.Color(night ? 0x061a18 : 0x06140f); scene.fog = new THREE.Fog(scene.background, 9, 26);
 scene.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), 0.03).texture; scene.environmentIntensity = night ? .35 : .45;
 const cam = new THREE.PerspectiveCamera(32, W / H, .1, 60); cam.position.set(0, 2.9, night ? 12 : 13); cam.lookAt(0, night ? 3.0 : 3.35, 0);
@@ -39,22 +39,24 @@ let floor;
 if (night) {
   const g = new THREE.PlaneGeometry(40, 30, 260, 200); g.rotateX(-Math.PI / 2); const a = g.attributes.position;
   for (let i = 0; i < a.count; i++) { const x = a.getX(i), z = a.getZ(i); a.setY(i, .07 * Math.sin(x * 1.7 + z) + .05 * Math.sin(z * 2.9 - x) + R() * .035 - .1); } g.computeVertexNormals();
-  floor = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: 0x9dbdb0, roughness: .9, envMapIntensity: .3 }));
+  floor = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: kind === 'stadium' ? 0x1c6b3c : 0x9dbdb0, roughness: .9, envMapIntensity: .3 }));
   ball.position.set(-.6, 1.0, .3); stack(1.55, .5, 7); stack(2.2, -.2, 4); stack(1.2, -.75, 10);
   coin(.95, .12, 1.75, .35, .2); coin(-1.9, .1, 1.5, -.3, .25); coin(2.3, .1, 1.5, .2, -.3); coin(-2.4, .1, .2, .3, .3);
   for (const sx of [-1, 1]) { for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) dot(sx * 4.4 + (i - 1.5) * .42, 5.1 + j * .42, -10, .5, 0xfff0c8, .95, soft); dot(sx * 4.4, 5.5, -10.1, 8, 0x9fd8b8, .4, soft); }
   for (let i = 0; i < 260; i++) dot((R() - .5) * 17, 1.5 + R() * 1.7, -11 - R(), .09 + R() * .12, R() > .5 ? 0xf2b705 : 0xbfe8d2, .5, soft);
-  for (let i = 0; i < 200; i++) dot((R() - .5) * 9, R() * 7, -4 + R() * 9, .03 + R() * .07, 0xffffff, .5 + R() * .3, soft);
+  if (kind === 'boxing') for (let i = 0; i < 200; i++) dot((R() - .5) * 9, R() * 7, -4 + R() * 9, .03 + R() * .07, 0xffffff, .5 + R() * .3, soft);
   light(0xdff5ea, 260, -6, 9, 5, true); light(0xffc65c, 220, 7, 5, -3);
 } else {
   floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 30), new THREE.MeshPhysicalMaterial({ color: 0x0a3a2a, roughness: .5, metalness: 0, envMapIntensity: .08 })); floor.rotation.x = -Math.PI / 2;
   for (let i = -2; i <= 2; i++) for (let j = -1; j <= 1; j++) stack(i * .82 + (j % 2) * .1, j * .82, 3 + (i * i + j * 5 + 9) % 3);
   ball.position.set(0, 1.72, 0); stack(-2.6, .9, 4); stack(2.6, .7, 6); coin(-1.5, .06, 2); coin(1.3, .06, 2.2); 
+  if (kind !== 'coins') {
   const red = new THREE.MeshPhysicalMaterial({ color: 0x0b6b47, roughness: .35, clearcoat: .6, side: 2 });
   for (const ry of [0, Math.PI / 2]) { const pts = []; const g = new THREE.CylinderGeometry(1.275, 1.275, .24, 96, 1, true); const m = new THREE.Mesh(g, red); m.rotation.set(Math.PI / 2, 0, ry + .45); m.position.copy(ball.position); m.castShadow = true; scene.add(m); }
   for (const s of [-1, 1]) { const b = new THREE.Mesh(new THREE.TorusGeometry(.3, .085, 20, 60), red); b.scale.set(1.35, .8, 1.6); b.position.set(s * .37, ball.position.y + 1.42, .1); b.rotation.z = s * .45; b.castShadow = true; scene.add(b); }
   const k = new THREE.Mesh(new THREE.SphereGeometry(.15, 32, 24), red); k.position.set(0, ball.position.y + 1.32, .1); scene.add(k);
-  for (let i = 0; i < 90; i++) { const y = R() * 8.2, w = (8.6 - y) * .62; dot((R() - .5) * 2 * w, y + .8, -6 - R() * 3, .22 + R() * .5, [0xf2b705, 0xffdf8a, 0x2fae7a][i % 3], .22 + R() * .35); }
+  }
+  for (let i = 0; i < 90; i++) { const y = R() * 8.2, w = kind === 'coins' ? 5 : (8.6 - y) * .62; dot((R() - .5) * 2 * w, y + .8, -6 - R() * 3, .22 + R() * .5, [0xf2b705, 0xffdf8a, 0x2fae7a][i % 3], .22 + R() * .35); }
   light(0xffe2a6, 260, -5, 8, 6, true); light(0x5fe0a8, 160, 7, 4, -3);
 }
 if (kind === 'gold') scene.children.filter(o => o.isMesh || o.isSprite && o.position.z > -5).forEach(o => { o.visible = false; });

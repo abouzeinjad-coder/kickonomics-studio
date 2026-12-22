@@ -1,0 +1,69 @@
+{
+ "hero": "hero.jpg",
+ "heroPos": "50% 50%",
+ "slides": [
+  {
+   "type": "cover",
+   "image": "cover.jpg",
+   "tag": "YEAR IN REVIEW",
+   "title": "Football money 2026 *in 5 numbers*",
+   "size": 92,
+   "sub": "One year. Five numbers. A lot of zeros.",
+   "crest": "premierleague"
+  },
+  {
+   "type": "stat",
+   "label": "1 · Prize money for Spain",
+   "value": "$51M",
+   "text": "The biggest World Cup winner's cheque *ever.*",
+   "source": "CNBC, July 2026",
+   "crest": "flag-spain"
+  },
+  {
+   "type": "stat",
+   "label": "2 · Biggest fee in England",
+   "value": "£125M",
+   "text": "Enzo Fernández, *Chelsea to Man City.*",
+   "source": "Sky Sports, September 2026",
+   "crest": "mancity"
+  },
+  {
+   "type": "stat",
+   "label": "3 · Best-paid footballer",
+   "value": "$300M",
+   "text": "Cristiano Ronaldo's estimated earnings, *before tax.*",
+   "source": "Forbes, October 2026 (estimate)"
+  },
+  {
+   "type": "stat",
+   "label": "4 · Richest club",
+   "value": "€1.16BN",
+   "text": "Real Madrid's revenue in 2024/25. *No club earns more.*",
+   "source": "Deloitte Football Money League, January 2026",
+   "crest": "realmadrid",
+   "size": 200
+  },
+  {
+   "type": "stat",
+   "label": "5 · Paid to 20 clubs",
+   "value": "£3.14BN",
+   "text": "Premier League payments for 2025/26. *A record.*",
+   "source": "The Esk, Premier League central payments 2025/26",
+   "crest": "premierleague",
+   "size": 200
+  },
+  {
+   "type": "cta",
+   "title": "Which number *shocked you most?*",
+   "crests": [
+    "flag-spain",
+    "mancity",
+    "realmadrid",
+    "premierleague"
+   ],
+   "sub": "Tell us in the comments 👇"
+  }
+ ],
+ "caption": "2026 in five numbers. 💰\nA World Cup, a £125M deadline day deal and a $300M footballer.\nSwipe through the year ➡️\nWhich number shocked you most? See you in 2027! 🎆👇",
+ "hashtags": "#football2026 #yearinreview #ronaldo #realmadrid #mancity #premierleague #worldcup2026 #footballbusiness #newyearseve #kickonomics"
+}

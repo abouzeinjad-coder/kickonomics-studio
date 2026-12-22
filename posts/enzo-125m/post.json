@@ -1,0 +1,87 @@
+{
+ "hero": "hero.jpg",
+ "heroPos": "50% 50%",
+ "slides": [
+  {
+   "type": "cover",
+   "image": "cover.jpg",
+   "tag": "TRANSFER MONEY",
+   "title": "The £125M *deadline day* deal",
+   "size": 96,
+   "sub": "Chelsea sold. Man City paid. A record was matched.",
+   "crest": "mancity"
+  },
+  {
+   "type": "stat",
+   "label": "1 September 2026",
+   "value": "£125M",
+   "text": "Man City sign Enzo Fernández. *Joint British record.*",
+   "source": "Sky Sports, BBC, September 2026",
+   "crest": "mancity"
+  },
+  {
+   "type": "bars",
+   "title": "One player, *two record fees*",
+   "bars": [
+    {
+     "label": "Benfica to Chelsea · 2023",
+     "value": "£106.8M",
+     "amount": 106.8
+    },
+    {
+     "label": "Chelsea to Man City · 2026",
+     "value": "£125M",
+     "amount": 125
+    }
+   ],
+   "source": "Press reports 2023, Sky Sports 2026",
+   "note": "Both were British record fees on the day. The 2026 fee equalled the record."
+  },
+  {
+   "type": "stat",
+   "label": "Chelsea's price difference",
+   "value": "+£18M",
+   "text": "Sold for more than they paid, *before* wages and other costs.",
+   "source": "Own calculation, based on reported fees",
+   "crest": "chelsea"
+  },
+  {
+   "type": "list",
+   "title": "Level *at the top*",
+   "source": "Sky Sports, September 2026",
+   "rows": [
+    {
+     "crest": "liverpool",
+     "kicker": "£125M · 2025",
+     "name": "Alexander Isak",
+     "detail": "Newcastle to Liverpool"
+    },
+    {
+     "crest": "mancity",
+     "kicker": "£125M · 2026",
+     "name": "Enzo Fernández",
+     "detail": "Chelsea to Man City"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "label": "Man City · summer 2026",
+   "value": "£458M",
+   "text": "Spent in one window. *A Premier League record.* Sales brought in over £300M.",
+   "source": "BBC, Sports Mole, September 2026",
+   "crest": "mancity"
+  },
+  {
+   "type": "cta",
+   "title": "Is Enzo worth *£125M?*",
+   "crests": [
+    "chelsea",
+    "mancity"
+   ],
+   "sub": "Tell us in the comments 👇"
+  }
+ ],
+ "caption": "£125M on deadline day. 💸\nEnzo Fernández left Chelsea for Man City and matched the British transfer record. It was the second time a record fee was paid for him.\nSwipe for the numbers ➡️\nIs he worth it? 👇",
+ "hashtags": "#enzofernandez #mancity #chelseafc #transfernews #deadlineday #premierleague #football #footballbusiness #kickonomics"
+}
