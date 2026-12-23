@@ -1,0 +1,18 @@
+# Facts for The Legends 2027 (all checked in the English Wikipedia article text, December 2026)
+Plan: 1 Feb to 30 June 2027, 8:00 The Legends, 18:00 money and quiz series. No player twice in The Legends.
+
+- Shevchenko: failed a dribbling test for a sports school in Kyiv in 1986, a Dynamo scout saw him at a youth tournament. Evacuated after Chernobyl.
+- Del Piero: Juventus were put into Serie B in 2006 (Calciopoli); he stayed and captained them straight back.
+- Cantona: assault on a spectator 1995, two weeks prison reduced to community service, then the seagulls sentence.
+- Roy Keane: his Labrador Triggs became famous around the world after the 2002 World Cup row.
+- Giggs: never sent off in 24 seasons for Manchester United.
+- Owen: flew to Newcastle training by helicopter.
+- Fowler: The Observer 2005: 28 million pounds and nearly 100 properties.
+- Gascoigne: booked for jokingly booking the referee (30 December 1995, Rangers v Hibernian).
+- Best: "O Quinto Beatle" after two goals at Benfica, 9 March 1966.
+- Moore: accused of stealing a bracelet in Bogota before the 1970 World Cup.
+- Banks: lost the sight in his right eye in 1972, later NASL Goalkeeper of the Year with one eye.
+- Lineker: never got a yellow or red card in any type of game.
+- Hurst: one first-class cricket match (Essex v Lancashire 1962): 0 not out and 0.
+- Law: scored six in a 1961 FA Cup tie at Luton, match abandoned, goals did not count, City lost the replay 3-1.
+- Not usable from the article: Scholes (boots), Rooney (hoover), Schmeichel (shirt size).
