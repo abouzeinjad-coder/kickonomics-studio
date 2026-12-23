@@ -1,6 +1,6 @@
 // node reels/build.js <reel-id> : renders reels/<id>/reel.html frame by frame, adds a code-made beat, writes out/reels/<id>.mp4
 const { chromium } = require('playwright'), { execFileSync } = require('child_process'), fs = require('fs'), path = require('path'), os = require('os');
-const id = process.argv[2], dir = path.join(__dirname, id), FPS = 30, N = 4;
+const id = process.argv[2], dir = path.join(__dirname, id), FPS = +(fs.readFileSync(path.join(dir, 'reel.html'), 'utf8').match(/data-fps="(\d+)"/) || [0, 30])[1], N = 4;
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'reel-')), out = path.join(__dirname, '../out/reels'); fs.mkdirSync(out, { recursive: true });
 (async () => {
   const b = await chromium.launch(); let total = 0;
