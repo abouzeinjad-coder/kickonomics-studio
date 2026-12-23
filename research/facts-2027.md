@@ -35,3 +35,11 @@ Built for 15 to 28 February (English Wikipedia article text):
 - Xabi Alonso: 65 yards at Luton Jan 2006, again from own half v Newcastle. Butragueno: four goals in the 5-1 v Denmark 1986; Ballon d'Or third 1986 and 1987.
 - Hugo Sanchez: somersault for his sister Herlinda (gymnast, Montreal 1976). Aguero: "Kun" from Kum-Kum; debut 15 years 35 days.
 - Luis Enrique: Frankfurt Ironman 2007, Marathon des Sables 2008. Yaya Toure: birthday row 2014, left 2018.
+
+Built for March (English Wikipedia article text, league totals only where the full table is incomplete):
+- Stoichkov two-month ban 1990-91; Bebeto baby celebration v Netherlands 1994, son Mattheus; Zanetti rejected by Independiente, delivered milk; Greaves caught the dog 1962, Garrincha kept it.
+- Kubala fled Hungary Jan 1949 in a truck; Socrates doctor, stopped smoking for 1982; Terry in goal at Reading 14 Oct 2006; Ardiles in Escape to Victory; Gento six European Cups (equalled 2024).
+- Dunga = Dopey; Pires penalty pass; Jairzinho scored in every 1970 game; Kempes handball v Poland 1978; Hurst 0 and 0 for Essex 1962; Romario 1000th goal 20 May 2007 (784 official), senator 2014.
+- Pique and Shakira share 2 February; Dalglish Rangers pictures; Mascherano Argentina debut before River Plate, one Barcelona goal (26 Apr 2017); Carlos Alberto arrived on the 1977 blackout day; Simeone admitted acting.
+- Taffarel three penalties in the 1988 Olympic semi-final; Passarella banned long hair; Busquets father and son; Wright turned pro at 21; Torres goalkeeper then Captain Tsubasa; Koeman 238 goals; Rush four goals Nov 1982.
+- Owen helicopter; Juninho copied Marcelinho; Tostao retina, doctor; Scholes retired 31 May 2011, back 8 Jan 2012.
