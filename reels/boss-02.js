@@ -4,7 +4,7 @@ const row=(a,b,c='')=>`<div class="row"><span>${a}</span><span class="${c}">${b}
 const V={a:{bg:[['Money in the bank','£27M','g'],['Debt','£0','g'],['League position','12th','r']],h1:'You <b>sold</b> your best player.',h2:'Your fans are furious.',
  s2:'Three games<br><b>without him.</b>',p1:'Goals scored',big:'0',p2:'Three defeats. You need a striker.',
  s3:'You have <b>£27M.</b>',r3:[['The kid, age 19','£8M','g'],['The old star, age 33','£25M','r'],['Money for both?','No','r']],h3:'You can only buy <b>one.</b>',
- A:['Buy the kid','£8M. Fast, but he never played in a top league.'],B:['Buy the old star','£25M. He scored 200 goals, but he is 33.'],
+ A:['The kid','£8M. Fast, but he never played in a top league.'],B:['The old star','£25M. He scored 200 goals, but he is 33.'],
  cap:'You sold your star for £100M. The debt is gone. So are the goals. 😬\nYou have £27M and you need a striker.\nA) Buy the kid, 19, for £8M\nB) Buy the old star, 33, for £25M'},
 b:{bg:[['Money in the bank','£12M','g'],['Debt','£85M','r'],['League position','6th','g']],h1:'You <b>kept</b> your best player.',h2:'Then the bank calls.',
  s2:'The bank wants its <b>money back.</b>',p1:'You must pay',big:null,p2:'You have until 31 January.',
