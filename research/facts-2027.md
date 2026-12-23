@@ -43,3 +43,10 @@ Built for March (English Wikipedia article text, league totals only where the fu
 - Pique and Shakira share 2 February; Dalglish Rangers pictures; Mascherano Argentina debut before River Plate, one Barcelona goal (26 Apr 2017); Carlos Alberto arrived on the 1977 blackout day; Simeone admitted acting.
 - Taffarel three penalties in the 1988 Olympic semi-final; Passarella banned long hair; Busquets father and son; Wright turned pro at 21; Torres goalkeeper then Captain Tsubasa; Koeman 238 goals; Rush four goals Nov 1982.
 - Owen helicopter; Juninho copied Marcelinho; Tostao retina, doctor; Scholes retired 31 May 2011, back 8 Jan 2012.
+
+Built for April (English Wikipedia article text and career tables; league totals only where the full table does not add up):
+- Forlan Golden Ball 2010, ATP doubles 2024; Higuita scorpion kick Wembley 6 Sept 1995, idea from a child; Zamorano 1+8; Cannavaro ball boy, 100th cap 9 July 2006; Riquelme eldest of eleven, penalty 25 Apr 2006.
+- Campos striker, 14 goals; Zola "shorter than me", 30 seconds v Stuttgart 1998; Baresi brother Giuseppe at Inter; Rossi ban 1980-82, six goals; Chilavert hat-trick 1999, Copa America 1999.
+- Gullit Mandela, song "South Africa"; Chiellini degrees 2010 and 2017; Di Natale refused Juventus 2010, Morosini's sister; Asprilla fur coat, hat-trick v Barcelona 17 Sept 1997; Nesta's father a Lazio fan.
+- Rivera debut 2 June 1959, parliament 1987; Gattuso fish shop 2010; Riva Rombo di Tuono, title 1970; Inzaghi Ferguson quote, 10 Serie A hat-tricks; Facchetti coin toss 1968; Blanco governor of Morelos 2018-24.
+- Milito two goals 22 May 2010; Valderrama wigs, 26 assists in 2000; Seedorf three clubs; Kluivert 85th minute 1995; Van der Sar 1,311 minutes; Davids glaucoma, glasses 4 Sept 1999; Overmars farm; Rijkaard v Voller 1990; Zoff eggs, 33 cm.

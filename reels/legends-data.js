@@ -95,4 +95,5 @@ const L=[
 ['keegan','2027-01-31','KEEGAN',['eng',7],[744,254,63,21],'England','21 goals for England','st',[['liverpool','Liverpool','1971 – 1977','liv',7],['hsv','Hamburger SV','1977 – 1980','hsv',7],['southampton','Southampton','1980 – 1982','sou',7],['newcastle','Newcastle United','1982 – 1984','new',7]],'He was a <b>pop star</b><br>in Germany.',[['vinyl','1979: a footballer<br><b>makes a record</b>'],['chart','Top ten in Germany!<small>He played for Hamburg then.</small>']],'While he played for Hamburg he released the song Head Over Heels in Love. It reached number 10 in Germany.','#keegan #hsv #liverpool']];
 L.push(...require('./legends-2027.js')({P,A,T,ball,cup,paper,big,G,W,D,R,B}));
 L.push(...require('./legends-2027-03.js')({P,A,T,ball,cup,paper,big,G,W,D,R,B}));
+L.push(...require('./legends-2027-04.js')({P,A,T,ball,cup,paper,big,G,W,D,R,B}));
 module.exports={P,A,L,glove};
