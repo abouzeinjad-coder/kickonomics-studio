@@ -13,4 +13,4 @@ document.querySelector('#pl').insertAdjacentHTML('afterend','<img id="p2" src=".
 reel({duration:15.5,cuts:[0,2.6,5.6,8.8,12.4],coins:[.12,.3,1,.6,.5],cam:[[860,110,760,900,90,740],[820,130,860,850,115,845],[100,2000,2000,100,2000,2000],[100,2000,2000,100,2000,2000],[100,2000,2000,100,2000,2000]],
 tick(t,i,u){const e=$('#p2'),big=i===2;e.style.display=i>=2?'block':'none';e.style.width=(big?820+u*10:i===3?560:760)+'px';e.style.left=(big?130-u*5:i===3?480:160)+'px';e.style.top=(big?860:i===3?1120:930)-u*3+'px';
 if(i===1)$('#a').textContent=fm(X.buy[0]*eo(u/.7),X.buy[0]);if(i===2)$('#b').textContent=fm(X.sell[0]*eo(u/.7),X.sell[0]);
-if(i===3)A('.bar').forEach((b,n)=>{const m=n?X.sell[0]:X.buy[0],v=m*cl((u-.2)/1.2);b.querySelector('i').style.width=Math.max(8,v/X.sell[0]*600)+'px';b.querySelector('span').textContent=fm(v,m)})}})</script>
+if(i===3)A('.bar').forEach((b,n)=>{const m=n?X.sell[0]:X.buy[0],v=m*cl((u-.2)/1.2);b.querySelector('i').style.width=Math.max(8,v/Math.max(X.sell[0],X.buy[0])*600)+'px';b.querySelector('span').textContent=fm(v,m)})}})</script>
