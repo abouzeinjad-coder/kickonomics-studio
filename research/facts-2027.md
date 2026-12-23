@@ -50,3 +50,10 @@ Built for April (English Wikipedia article text and career tables; league totals
 - Gullit Mandela, song "South Africa"; Chiellini degrees 2010 and 2017; Di Natale refused Juventus 2010, Morosini's sister; Asprilla fur coat, hat-trick v Barcelona 17 Sept 1997; Nesta's father a Lazio fan.
 - Rivera debut 2 June 1959, parliament 1987; Gattuso fish shop 2010; Riva Rombo di Tuono, title 1970; Inzaghi Ferguson quote, 10 Serie A hat-tricks; Facchetti coin toss 1968; Blanco governor of Morelos 2018-24.
 - Milito two goals 22 May 2010; Valderrama wigs, 26 assists in 2000; Seedorf three clubs; Kluivert 85th minute 1995; Van der Sar 1,311 minutes; Davids glaucoma, glasses 4 Sept 1999; Overmars farm; Rijkaard v Voller 1990; Zoff eggs, 33 cm.
+
+Built for May (English Wikipedia article text and career tables; league or single-club totals where the full table is incomplete):
+- Giggs 22 seasons, England schoolboys; Vieira last kick 2005; Klinsmann dive v Sheffield Wednesday 1994, baker 1982; Keane trials, 3.75m; Rivellino flip flap, kick-off story; Fowler 4:33 v Arsenal, Fair Play 1997.
+- Matthaus five World Cups; Garrincha 6 cm, one defeat in 50; Silva goalkeeper, Sha Tin Oct 2026; Adams captain at 21, Sporting Chance 2000; Adriano 7 goals Copa 2004; Rummenigge song 1983 no. 43.
+- Seaman ponytail 2005, 1,000th game; Ballack 2002; Laudrup five titles, Swansea 2013; Dida three saves 2003, volleyball; Breitner 150,000 DM, penalty 1974; Van Persie parents, 50 goals record until 2025.
+- Schweinsteiger skiing, 500th game 23 May 2015; Hierro 128 for Real; Sneijder 134 caps; Robben Groningen 2020; Mancini interview panel, 37 games; Vialli 12.5m, no agent; Voller finals 1986, 1990, 2002.
+- Guardiola Cruyff half-time, German 4-5 hours; Toni 31 goals 2006, 22 goals 2015; Maier duck, 442; Effenberg Dallas 1994, MVP 2001; Marcelo grandfather; Charlton Munich 1958, 1968.

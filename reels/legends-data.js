@@ -96,4 +96,5 @@ const L=[
 L.push(...require('./legends-2027.js')({P,A,T,ball,cup,paper,big,G,W,D,R,B}));
 L.push(...require('./legends-2027-03.js')({P,A,T,ball,cup,paper,big,G,W,D,R,B}));
 L.push(...require('./legends-2027-04.js')({P,A,T,ball,cup,paper,big,G,W,D,R,B}));
+L.push(...require('./legends-2027-05.js')({P,A,T,ball,cup,paper,big,G,W,D,R,B}));
 module.exports={P,A,L,glove};
