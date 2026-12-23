@@ -1,6 +1,16 @@
-Premier League goals, whole career.
+Who scored more Premier League goals? Premier League goals, whole career.
 
-How many did you get? Be honest 👇
+Three rounds: Kane or Rooney, Henry or Agüero, Le Tissier or Scholes.
+
+How many did you get? Write 0, 1, 2 or 3 👇
+
+👤 Who is who:
+Harry Kane: striker, England
+Wayne Rooney: striker, England
+Thierry Henry: striker, France
+Sergio Agüero: striker, Argentina
+Matt Le Tissier: midfielder, England
+Paul Scholes: midfielder, England
 
 Source: Wikipedia.
 

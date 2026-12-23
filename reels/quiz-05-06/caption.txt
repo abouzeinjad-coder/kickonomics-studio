@@ -1,6 +1,16 @@
-Games for England.
+Who played more games for England? Games for England.
 
-How many did you get? Be honest 👇
+Three rounds: Beckham or Gerrard, Shearer or Owen, Rooney or Charlton.
+
+How many did you get? Write 0, 1, 2 or 3 👇
+
+👤 Who is who:
+David Beckham: midfielder, England
+Steven Gerrard: midfielder, England
+Alan Shearer: striker, England
+Michael Owen: striker, England
+Wayne Rooney: striker, England
+Bobby Charlton: midfielder, England
 
 Source: Wikipedia.
 

@@ -1,6 +1,16 @@
-Goals for the national team.
+Who scored more for his country? Goals for the national team.
 
-How many did you get? Be honest 👇
+Three rounds: Klose or Müller, Puskás or Kocsis, Shevchenko or Ibrahimović.
+
+How many did you get? Write 0, 1, 2 or 3 👇
+
+👤 Who is who:
+Miroslav Klose: striker, Germany
+Gerd Müller: striker, Germany
+Ferenc Puskás: striker, Hungary
+Sándor Kocsis: striker, Hungary
+Andriy Shevchenko: striker, Ukraine
+Zlatan Ibrahimović: striker, Sweden
 
 Source: Wikipedia.
 

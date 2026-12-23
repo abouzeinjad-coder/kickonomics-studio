@@ -5,3 +5,4 @@ assets/shirts/legends/
 # videos from February 2027 on live on the media-2027 branch, not here
 out/reels/*
 assets/shirts/money/
+reels/.badge*.html

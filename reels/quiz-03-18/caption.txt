@@ -1,6 +1,8 @@
-Famous grounds in Europe.
+Which stadium is bigger? Famous grounds in Europe.
 
-How many did you get? Be honest 👇
+Three rounds: Celtic or Ajax, Marseille or Benfica, Stuttgart or Napoli.
+
+How many did you get? Write 0, 1, 2 or 3 👇
 
 Source: Wikipedia.
 
