@@ -136,4 +136,4 @@ for t,_,m in ev: k=int(t*1920);trk+=vl(k-last)+m;last=k
 trk+=b'\0\xff\x2f\0';d=tempfile.mkdtemp();mid,raw=d+'/a.mid',d+'/a.wav'
 open(mid,'wb').write(b'MThd'+struct.pack('>IHHH',6,0,1,960)+b'MTrk'+struct.pack('>I',len(trk))+trk)
 subprocess.run(['fluidsynth','-ni','-q','-g','0.5','-r','48000','-o','synth.reverb.room-size=0.7','-o','synth.reverb.level=0.6','-F',raw,'/usr/share/sounds/sf2/FluidR3_GM.sf2',mid],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
-subprocess.run(['ffmpeg','-y','-loglevel','error','-i',raw,'-af',f'apad,atrim=0:{T},highpass=f=32,equalizer=f=3000:t=q:w=1:g=2,acompressor=threshold=-18dB:ratio=2.5:attack=12:release=160:makeup=2,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000,afade=t=out:st={T-.5}:d=0.5','-ac','2',out],check=True)
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i',raw,'-af',f'apad,atrim=0:{T},highpass=f=32,equalizer=f=3000:t=q:w=1:g=2,acompressor=threshold=-18dB:ratio=2.5:attack=12:release=160:makeup=2,loudnorm=I=-19:TP=-3:LRA=9,aresample=48000,afade=t=out:st={T-.5}:d=0.5','-ac','2',out],check=True)
