@@ -1,0 +1,5 @@
+// Shirts for record-years and team-price-real. node reels/new-shirts.js jobs.json && node reels/shirt.js jobs.json
+const {P}=require('./legends-data.js'),fs=require('fs');const Q={mci:['#7DB9E3','#14285A','#7DB9E3','#F4F4F2']};
+const J=[['bale','Bale',11,'real'],['suarez','Suárez',9,'barca'],['debruyne','De Bruyne',17,'mci'],['pogba','Pogba',6,'utd'],['neymar','Neymar Jr',10,'psg'],['coutinho','Coutinho',14,'barca'],['felix','João Félix',7,'atl'],['havertz','Havertz',29,'che'],['grealish','Grealish',10,'mci'],['antony','Antony',21,'utd'],['enzo23','Enzo',5,'che'],['alvarez','J. Álvarez',19,'atl'],['isak','Isak',9,'liv'],['enzo26','Enzo','','mci'],
+['courtois','Courtois',1,'gkgr'],['valverde','Valverde',8,'real'],['konate','Konaté',16,'real'],['rudiger','Rüdiger',22,'real'],['cucurella','Cucurella',17,'real'],['tchouameni','Tchouaméni',14,'real'],['camavinga','Camavinga',6,'real'],['bellingham','Bellingham',5,'real'],['guler','Arda Güler',15,'real'],['diomande','Diomande',25,'real'],['mbappe','Mbappé',10,'real']];
+fs.writeFileSync(process.argv[2],JSON.stringify(J.map(([k,n,x,p])=>['assets/shirts/new/'+k+'.png',n.toUpperCase(),String(x),...(Q[p]||P[p])])));
