@@ -26,3 +26,12 @@ Built for 1 to 14 February (all from the English Wikipedia article text):
 - Lineker: teacher's report "concentrates too much on football", would "never make a living at that".
 - Cantona: two weeks prison, on appeal 120 hours of community service coaching children.
 - Moore: arrested without proof in Bogota, released, played the 1970 World Cup.
+
+Built for 15 to 28 February (English Wikipedia article text):
+- Di Stefano: kidnapped in Caracas 24 Aug 1963, released three days later. Crouch: robot dance 2006, seen before on TV from Beckham's party.
+- Villa: broke right femur aged four, trained left foot. Kocsis: 11 goals at the 1954 World Cup, 75 in 68 for Hungary.
+- Kompany: MBA Manchester Business School 2018. Puyol: refused Malaga 1998, began as goalkeeper.
+- Kopa: miner at 14, lost part of a finger 1947. Rooney: winner v Arsenal 19 Oct 2002 aged 16, ended 30-match run; originally a boxer.
+- Xabi Alonso: 65 yards at Luton Jan 2006, again from own half v Newcastle. Butragueno: four goals in the 5-1 v Denmark 1986; Ballon d'Or third 1986 and 1987.
+- Hugo Sanchez: somersault for his sister Herlinda (gymnast, Montreal 1976). Aguero: "Kun" from Kum-Kum; debut 15 years 35 days.
+- Luis Enrique: Frankfurt Ironman 2007, Marathon des Sables 2008. Yaya Toure: birthday row 2014, left 2018.
