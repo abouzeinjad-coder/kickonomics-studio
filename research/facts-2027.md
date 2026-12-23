@@ -16,3 +16,13 @@ Plan: 1 Feb to 30 June 2027, 8:00 The Legends, 18:00 money and quiz series. No p
 - Hurst: one first-class cricket match (Essex v Lancashire 1962): 0 not out and 0.
 - Law: scored six in a 1961 FA Cup tie at Luton, match abandoned, goals did not count, City lost the replay 3-1.
 - Not usable from the article: Scholes (boots), Rooney (hoover), Schmeichel (shirt size).
+
+Built for 1 to 14 February (all from the English Wikipedia article text):
+- Matthews: born 1 Feb 1915, never booked or sent off, first Ballon d'Or 1956 (aged 41), last season 1964-65.
+- Schmeichel: 11 career goals; keyboards with Robbie Williams, Copenhagen 2006.
+- Nedved: missed the 2003 Champions League final after a booking against Real Madrid; Ballon d'Or 2003.
+- Ljungberg: Calvin Klein contract 2003, one of the company's most successful campaigns.
+- Ferdinand: ballet, drama, gymnastics at the London Youth Games.
+- Lineker: teacher's report "concentrates too much on football", would "never make a living at that".
+- Cantona: two weeks prison, on appeal 120 hours of community service coaching children.
+- Moore: arrested without proof in Bogota, released, played the 1970 World Cup.
