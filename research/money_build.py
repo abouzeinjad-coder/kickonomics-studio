@@ -2,7 +2,7 @@
 import json,os,sys
 R=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,R)
 from money_plan import PLAN
-D=json.load(open(R+'/transfers-england.json'))
+D=[x for x in json.load(open(R+'/transfers-england-all.json')) if x['v']]
 C={'Chelsea':('chelsea','che'),'Liverpool':('liverpool','liv'),'Manchester City':('mancity','mci','Man City'),'Manchester United':('manutd','utd','Man United'),'Arsenal':('arsenal','ars'),'Tottenham Hotspur':('tottenham','tot','Tottenham'),'Tottenham Hotpsur':('tottenham','tot','Tottenham'),'Newcastle United':('newcastle','new','Newcastle'),'Aston Villa':('astonvilla','whu'),'West Ham United':('westham','whu','West Ham'),'Everton':('everton','eve'),'Fulham':('fulham','ful'),'Leeds United':('leeds','leeds','Leeds'),'Leicester City':('leicester','lei','Leicester'),'Crystal Palace':('crystalpalace','pal2'),'Brighton & Hove Albion':('brighton','rso','Brighton'),'Bournemouth':('bournemouth','milan'),'Wolverhampton Wanderers':('wolves','wolv','Wolves'),'Brentford':('brentford','sou'),'Nottingham Forest':('nottingham','cska','Forest'),'Southampton':('southampton','sou'),'Barcelona':('barcelona','barca'),'Real Madrid':('realmadrid','real'),'Atlético Madrid':('atletico','atl','Atlético'),'Bayern Munich':('bayern','bay','Bayern'),'Napoli':('napoli','nap'),'Juventus':('juventus','juve'),'Milan':('acmilan','milan','AC Milan'),'AC Milan':('acmilan','milan'),'Hamburger SV':('hsv','hsv','HSV'),'RB Leipzig':('leipzig','lei2','Leipzig'),'Ajax':('ajax','ajax'),'Galatasaray':('galatasaray','gala'),'Marseille':('marseille','mars'),'Roma':('roma','roma'),'Bayer Leverkusen':('leverkusen','leve','Leverkusen'),'Paris Saint-Germain':('psg','psg','Paris SG'),'Inter Milan':('inter','inter'),'Fenerbahçe':('fenerbahce','fen'),'Girona':('girona','lane'),'Monaco':('monaco','mona')}
 def tr(n,y,to=None):
     H=[x for x in D if x['n']==n and x['y']==y and (not to or x['t']==to)]
@@ -12,7 +12,7 @@ def cl(n):
     if n not in C:raise SystemExit('club '+n)
     c=C[n];return c[0],c[1],(c[2] if len(c)>2 else n)
 A=json.load(open(R+'/transfers-england-all.json'))
-FC={'Fluminense':'fluminense-own','Watford':'watford','Getafe':'getafe','Sheffield United':'sheffieldutd','Sporting CP':'sporting','Benfica':'benfica','Al-Hilal':'alhilal-own'}
+FC={'Fluminense':'fluminense-own','Watford':'watford','Getafe':'getafe','Sheffield United':'sheffieldutd','Sporting CP':'sporting','Benfica':'benfica','Al-Hilal':'alhilal-own','Stoke City':'stoke-own','Burnley':'burnley','Lyon':'lyon','Ipswich Town':'ipswich','Watford FC':'watford'}
 SRC='Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.'
 out=[];used={}
 def use(n,i):

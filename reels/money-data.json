@@ -952,7 +952,7 @@
 "Man United"
 ],
 "sell": [
-0.421,
+0.4206,
 "2024: sold",
 "girona",
 "Girona"
@@ -1436,5 +1436,1578 @@
 ],
 "src": "Fees as reported at the time. Source: Wikipedia. Shirt: our own illustration.",
 "id": "guess-02-28"
+},
+{
+"date": "2027-03-01",
+"kind": "quiz",
+"sub": [
+"Easy start",
+"Both play up front",
+"Last one. Careful!"
+],
+"h": "Who cost <b>more?</b>",
+"caption": "Only attackers today.\n\nThree rounds: Mbeumo or Jackson, Marmoush or Gakpo, Woltemade or Kudus.\n\nHow many did you get? Be honest 👇",
+"tags": "#striker #premierleague",
+"q": [
+[
+[
+"Mbeumo",
+"Man United, 2025",
+"manutd",
+65.0,
+"utd",
+""
+],
+[
+"Jackson",
+"Chelsea, 2023",
+"chelsea",
+32.0,
+"che",
+""
+]
+],
+[
+[
+"Marmoush",
+"Man City, 2025",
+"mancity",
+59.0,
+"mci",
+""
+],
+[
+"Gakpo",
+"Liverpool, 2023",
+"liverpool",
+35.4,
+"liv",
+""
+]
+],
+[
+[
+"Woltemade",
+"Newcastle, 2025",
+"newcastle",
+65.0,
+"new",
+""
+],
+[
+"Kudus",
+"Tottenham, 2025",
+"tottenham",
+55.0,
+"tot",
+""
+]
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"id": "quiz-03-01"
+},
+{
+"date": "2027-03-02",
+"kind": "flip",
+"hook": "Up again.<br>And <b>how!</b>",
+"q": [
+"Worth<br><b>£92.5 million?</b>",
+"Yes or no"
+],
+"caption": "2023: Newcastle paid £55M for Sandro Tonali.\n2026: Tottenham paid £92.5M.\n\nIs he worth that much? 👇",
+"tags": "#tonali #tottenham #newcastle",
+"buy": [
+55.0,
+"2023: bought",
+"newcastle",
+"Newcastle"
+],
+"sell": [
+92.5,
+"2026: sold",
+"tottenham",
+"Tottenham"
+],
+"profit": "+ £37.5M<br><b>in three years</b>",
+"src": "Sandro Tonali. Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"shirts": [
+[
+"Tonali",
+"",
+"new"
+],
+[
+"Tonali",
+"",
+"tot"
+]
+],
+"id": "flip-03-02"
+},
+{
+"date": "2027-03-03",
+"kind": "guess",
+"name": "Liam Delap",
+"shirt": [
+"Delap",
+"",
+"eng"
+],
+"line": "Three summers, three clubs",
+"caption": "£20M, £30M, £45M. Every summer a new club!\n\nWhen did you know it? 👇",
+"tags": "#delap #nffc #chelsea",
+"d": [
+[
+"mancity",
+"ipswich",
+2024,
+20.0
+],
+[
+"ipswich",
+"chelsea",
+2025,
+30.0
+],
+[
+"chelsea",
+"nottingham",
+2026,
+45.0
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirt: our own illustration.",
+"id": "guess-03-03"
+},
+{
+"date": "2027-03-04",
+"kind": "quiz",
+"sub": [
+"Easy start?",
+"Six or five?",
+"This one surprises many"
+],
+"h": "More <b>European Cups?</b>",
+"caption": "European Cup and Champions League titles.\n\nHow many did you get? Be honest 👇",
+"q": [
+[
+[
+"AC Milan",
+"Italy",
+"acmilan",
+7,
+"milan",
+""
+],
+[
+"Bayern",
+"Germany",
+"bayern",
+6,
+"bay",
+""
+]
+],
+[
+[
+"Barcelona",
+"Spain",
+"barcelona",
+5,
+"barca",
+""
+],
+[
+"Liverpool",
+"England",
+"liverpool",
+6,
+"liv",
+""
+]
+],
+[
+[
+"Man United",
+"England",
+"manutd",
+3,
+"utd",
+""
+],
+[
+"Forest",
+"England",
+"nottingham",
+2,
+"cska",
+""
+]
+]
+],
+"count": "n",
+"note": "Shirts: our own illustrations",
+"src": "European Cup and Champions League titles up to 2026. Source: Wikipedia. Shirts: our own illustrations.",
+"tags": "#championsleague #football",
+"capsrc": "Wikipedia",
+"id": "quiz-03-04"
+},
+{
+"date": "2027-03-05",
+"kind": "flip",
+"hook": "£45M down<br>to <b>£8.6M</b>",
+"q": [
+"Smart move<br><b>by Barcelona?</b>",
+"Yes or no"
+],
+"caption": "2022: Arsenal paid £45M for Gabriel Jesus.\n2026: Barcelona paid £8.6M.\n\nSmart move by Barcelona? 👇",
+"tags": "#gabrieljesus #arsenal #barcelona",
+"buy": [
+45.0,
+"2022: bought",
+"arsenal",
+"Arsenal"
+],
+"sell": [
+8.6,
+"2026: sold",
+"barcelona",
+"Barcelona"
+],
+"profit": "− £36.4M<br><b>in four years</b>",
+"src": "Gabriel Jesus. Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"shirts": [
+[
+"G. Jesus",
+"",
+"ars"
+],
+[
+"G. Jesus",
+"",
+"barca"
+]
+],
+"id": "flip-03-05"
+},
+{
+"date": "2027-03-06",
+"kind": "quiz",
+"sub": [
+"Only defenders today",
+"Two fast ones",
+"Same club, same summer"
+],
+"h": "Who cost <b>more?</b>",
+"caption": "Only defenders today.\n\nThree rounds: Livramento or Timber, Van de Ven or Saliba, Kerkez or Frimpong.\n\nHow many did you get? Be honest 👇",
+"tags": "#defender #premierleague",
+"q": [
+[
+[
+"Livramento",
+"Newcastle, 2023",
+"newcastle",
+40.0,
+"new",
+""
+],
+[
+"Timber",
+"Arsenal, 2023",
+"arsenal",
+34.0,
+"ars",
+""
+]
+],
+[
+[
+"Van de Ven",
+"Tottenham, 2023",
+"tottenham",
+34.5,
+"tot",
+""
+],
+[
+"Saliba",
+"Arsenal, 2019",
+"arsenal",
+27.0,
+"ars",
+""
+]
+],
+[
+[
+"Kerkez",
+"Liverpool, 2025",
+"liverpool",
+40.0,
+"liv",
+""
+],
+[
+"Frimpong",
+"Liverpool, 2025",
+"liverpool",
+29.5,
+"liv",
+""
+]
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"id": "quiz-03-06"
+},
+{
+"date": "2027-03-07",
+"kind": "guess",
+"name": "Xherdan Shaqiri",
+"shirt": [
+"Shaqiri",
+"",
+"den"
+],
+"line": "Small man, big shots",
+"caption": "Inter, Stoke, Liverpool, Lyon. What a tour!\n\nWhen did you know it? 👇",
+"tags": "#shaqiri #liverpool #switzerland",
+"d": [
+[
+"inter",
+"stoke-own",
+2015,
+12.0
+],
+[
+"stoke-own",
+"liverpool",
+2018,
+13.0
+],
+[
+"liverpool",
+"lyon",
+2021,
+9.5
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirt: our own illustration.",
+"id": "guess-03-07"
+},
+{
+"date": "2027-03-08",
+"kind": "quiz",
+"sub": [
+"Only midfielders today",
+"Both a lot of money",
+"Last one. Careful!"
+],
+"h": "Who cost <b>more?</b>",
+"caption": "Only midfielders today.\n\nThree rounds: Ugarte or Gravenberch, Ndombele or Phillips, Fabinho or Merino.\n\nHow many did you get? Be honest 👇",
+"tags": "#midfielder #premierleague",
+"q": [
+[
+[
+"Ugarte",
+"Man United, 2024",
+"manutd",
+50.0,
+"utd",
+""
+],
+[
+"Gravenberch",
+"Liverpool, 2023",
+"liverpool",
+34.3,
+"liv",
+""
+]
+],
+[
+[
+"Ndombele",
+"Tottenham, 2019",
+"tottenham",
+53.8,
+"tot",
+""
+],
+[
+"Phillips",
+"Man City, 2022",
+"mancity",
+45.0,
+"mci",
+""
+]
+],
+[
+[
+"Fabinho",
+"Liverpool, 2018",
+"liverpool",
+39.0,
+"liv",
+""
+],
+[
+"Merino",
+"Arsenal, 2024",
+"arsenal",
+27.4,
+"ars",
+""
+]
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"id": "quiz-03-08"
+},
+{
+"date": "2027-03-09",
+"kind": "flip",
+"hook": "£25M more<br>in <b>two years</b>",
+"q": [
+"Who won<br><b>this deal?</b>",
+"Brighton or Chelsea"
+],
+"caption": "2023: Brighton paid £30M for João Pedro.\n2025: Chelsea paid £55M.\n\nWho won this deal: Brighton or Chelsea? 👇",
+"tags": "#joaopedro #chelsea #brighton",
+"buy": [
+30.0,
+"2023: bought",
+"brighton",
+"Brighton"
+],
+"sell": [
+55.0,
+"2025: sold",
+"chelsea",
+"Chelsea"
+],
+"profit": "+ £25M<br><b>in two years</b>",
+"src": "João Pedro. Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"shirts": [
+[
+"João Pedro",
+"",
+"rso"
+],
+[
+"João Pedro",
+"",
+"che"
+]
+],
+"id": "flip-03-09"
+},
+{
+"date": "2027-03-10",
+"kind": "guess",
+"name": "Kieran Trippier",
+"shirt": [
+"Trippier",
+"",
+"eng"
+],
+"line": "Champion of Spain in 2021",
+"caption": "From £3.5M to Spain and back.\n\nWhen did you know it? 👇",
+"tags": "#trippier #newcastle #atletico",
+"d": [
+[
+"burnley",
+"tottenham",
+2015,
+3.5
+],
+[
+"tottenham",
+"atletico",
+2019,
+20.0
+],
+[
+"atletico",
+"newcastle",
+2022,
+12.0
+],
+[
+"newcastle",
+"wolves",
+2026,
+"Free"
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirt: our own illustration.",
+"id": "guess-03-10"
+},
+{
+"date": "2027-03-11",
+"kind": "quiz",
+"sub": [
+"The top four",
+"Blue against blue",
+"Old history!"
+],
+"h": "More <b>English titles?</b>",
+"caption": "English league titles since 1888.\n\nHow many did you get? Be honest 👇",
+"q": [
+[
+[
+"Arsenal",
+"London",
+"arsenal",
+14,
+"ars",
+""
+],
+[
+"Man City",
+"Manchester",
+"mancity",
+10,
+"mci",
+""
+]
+],
+[
+[
+"Chelsea",
+"London",
+"chelsea",
+6,
+"che",
+""
+],
+[
+"Everton",
+"Liverpool",
+"everton",
+9,
+"eve",
+""
+]
+],
+[
+[
+"Sunderland",
+"North East",
+"sunderland",
+6,
+"sou",
+""
+],
+[
+"Newcastle",
+"North East",
+"newcastle",
+4,
+"new",
+""
+]
+]
+],
+"count": "n",
+"note": "Shirts: our own illustrations",
+"src": "English league titles up to 2026. Source: Wikipedia. Shirts: our own illustrations.",
+"tags": "#premierleague #everton #sunderland",
+"capsrc": "Wikipedia",
+"id": "quiz-03-11"
+},
+{
+"date": "2027-03-12",
+"kind": "flip",
+"hook": "£32 million<br><b>gone.</b>",
+"q": [
+"Fair price<br><b>for Fred?</b>",
+"Yes or no"
+],
+"caption": "2018: Man United paid £47M for Fred.\n2023: Fenerbahçe paid £15M.\n\nWas £47M a fair price? 👇",
+"tags": "#fred #manutd #fenerbahce",
+"buy": [
+47.0,
+"2018: bought",
+"manutd",
+"Man United"
+],
+"sell": [
+15.0,
+"2023: sold",
+"fenerbahce",
+"Fenerbahçe"
+],
+"profit": "− £32M<br><b>in five years</b>",
+"src": "Fred. Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"shirts": [
+[
+"Fred",
+"",
+"utd"
+],
+[
+"Fred",
+"",
+"fen"
+]
+],
+"id": "flip-03-12"
+},
+{
+"date": "2027-03-13",
+"kind": "quiz",
+"sub": [
+"Old times: easy start",
+"Remember them?",
+"Last one. Careful!"
+],
+"h": "Who cost <b>more?</b>",
+"caption": "Do you remember these transfers?\n\nThree rounds: Bale or Fernandinho, Özil or Džeko, Benteke or Mata.\n\nHow many did you get? Be honest 👇",
+"tags": "#bale #ozil #throwback",
+"q": [
+[
+[
+"Bale",
+"Real Madrid, 2013",
+"realmadrid",
+85.3,
+"real",
+""
+],
+[
+"Fernandinho",
+"Man City, 2013",
+"mancity",
+30.0,
+"mci",
+""
+]
+],
+[
+[
+"Özil",
+"Arsenal, 2013",
+"arsenal",
+42.4,
+"ars",
+""
+],
+[
+"Džeko",
+"Man City, 2011",
+"mancity",
+27.0,
+"mci",
+""
+]
+],
+[
+[
+"Benteke",
+"Liverpool, 2015",
+"liverpool",
+32.5,
+"liv",
+""
+],
+[
+"Mata",
+"Chelsea, 2011",
+"chelsea",
+23.5,
+"che",
+""
+]
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"id": "quiz-03-13"
+},
+{
+"date": "2027-03-14",
+"kind": "guess",
+"name": "Ángel Di María",
+"shirt": [
+"Di María",
+"",
+"arg"
+],
+"line": "World champion 2022",
+"caption": "One year in England, two huge fees.\n\nWhen did you know it? 👇",
+"tags": "#dimaria #psg #argentina",
+"d": [
+[
+"realmadrid",
+"manutd",
+2014,
+59.7
+],
+[
+"manutd",
+"psg",
+2015,
+44.3
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirt: our own illustration.",
+"id": "guess-03-14"
+},
+{
+"date": "2027-03-15",
+"kind": "quiz",
+"sub": [
+"All moved in 2026",
+"New clubs, new shirts",
+"Last one. Careful!"
+],
+"h": "Who cost <b>more?</b>",
+"caption": "Big moves of 2026.\n\nThree rounds: Semenyo or Palestra, Jacquet or Vušković, Manzambi or Quenda.\n\nHow many did you get? Be honest 👇",
+"q": [
+[
+[
+"Semenyo",
+"Man City, 2026",
+"mancity",
+65.0,
+"mci",
+""
+],
+[
+"Palestra",
+"Chelsea, 2026",
+"chelsea",
+43.0,
+"che",
+""
+]
+],
+[
+[
+"Jacquet",
+"Liverpool, 2026",
+"liverpool",
+55.0,
+"liv",
+""
+],
+[
+"Vušković",
+"Brighton, 2026",
+"brighton",
+46.0,
+"rso",
+""
+]
+],
+[
+[
+"Manzambi",
+"Aston Villa, 2026",
+"astonvilla",
+52.0,
+"whu",
+""
+],
+[
+"Quenda",
+"Chelsea, 2026",
+"chelsea",
+40.0,
+"che",
+""
+]
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"id": "quiz-03-15",
+"tags": "#premierleague"
+},
+{
+"date": "2027-03-16",
+"kind": "flip",
+"hook": "One season.<br><b>£37M profit.</b>",
+"q": [
+"Best deal<br><b>of 2025?</b>",
+"Yes or no"
+],
+"caption": "2024: Bournemouth paid £12.8M for Dean Huijsen.\n2025: Real Madrid paid £50M.\n\nWas this the best deal of 2025? 👇",
+"tags": "#huijsen #realmadrid #bournemouth",
+"buy": [
+12.8,
+"2024: bought",
+"bournemouth",
+"Bournemouth"
+],
+"sell": [
+50.0,
+"2025: sold",
+"realmadrid",
+"Real Madrid"
+],
+"profit": "+ £37.2M<br><b>in one year</b>",
+"src": "Dean Huijsen. Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"shirts": [
+[
+"Huijsen",
+"",
+"milan"
+],
+[
+"Huijsen",
+"",
+"real"
+]
+],
+"id": "flip-03-16"
+},
+{
+"date": "2027-03-17",
+"kind": "guess",
+"name": "Lucas Digne",
+"shirt": [
+"Digne",
+"",
+"fra"
+],
+"line": "A left foot everyone wants",
+"caption": "Barcelona, Everton, Villa, Paris.\n\nWhen did you know it? 👇",
+"tags": "#digne #astonvilla #psg",
+"d": [
+[
+"barcelona",
+"everton",
+2018,
+18.0
+],
+[
+"everton",
+"astonvilla",
+2022,
+25.0
+],
+[
+"astonvilla",
+"psg",
+2026,
+8.5
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirt: our own illustration.",
+"id": "guess-03-17"
+},
+{
+"date": "2027-03-18",
+"kind": "quiz",
+"sub": [
+"Two loud ones",
+"Lisbon or Marseille?",
+"Last one. Careful!"
+],
+"h": "Bigger <b>stadium?</b>",
+"caption": "Famous grounds in Europe.\n\nHow many did you get? Be honest 👇",
+"q": [
+[
+[
+"Celtic",
+"Celtic Park",
+"celtic",
+60411,
+"green",
+""
+],
+[
+"Ajax",
+"Johan Cruyff Arena",
+"ajax",
+54990,
+"ajax",
+""
+]
+],
+[
+[
+"Marseille",
+"Vélodrome",
+"marseille",
+67394,
+"mars",
+""
+],
+[
+"Benfica",
+"Estádio da Luz",
+"benfica",
+68100,
+"ben",
+""
+]
+],
+[
+[
+"Stuttgart",
+"MHPArena",
+"stuttgart",
+60469,
+"vfb",
+""
+],
+[
+"Napoli",
+"Stadio Maradona",
+"napoli",
+54726,
+"nap",
+""
+]
+]
+],
+"count": "n",
+"note": "Shirts: our own illustrations",
+"src": "Capacity: Wikipedia, list of football stadiums. Shirts: our own illustrations.",
+"tags": "#stadium #celtic #benfica",
+"capsrc": "Wikipedia",
+"id": "quiz-03-18"
+},
+{
+"date": "2027-03-19",
+"kind": "flip",
+"hook": "£50 million<br><b>for a tackle king</b>",
+"q": [
+"Too expensive<br><b>from day one?</b>",
+"Yes or no"
+],
+"caption": "2019: Man United paid £50M for Aaron Wan-Bissaka.\n2024: West Ham paid £15M.\n\nToo expensive from day one? 👇",
+"tags": "#wanbissaka #manutd #westham",
+"buy": [
+50.0,
+"2019: bought",
+"manutd",
+"Man United"
+],
+"sell": [
+15.0,
+"2024: sold",
+"westham",
+"West Ham"
+],
+"profit": "− £35M<br><b>in five years</b>",
+"src": "Aaron Wan-Bissaka. Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"shirts": [
+[
+"Wan-Bissaka",
+"",
+"utd"
+],
+[
+"Wan-Bissaka",
+"",
+"whu"
+]
+],
+"id": "flip-03-19"
+},
+{
+"date": "2027-03-20",
+"kind": "quiz",
+"sub": [
+"Only wingers today",
+"Different times",
+"Last one. Careful!"
+],
+"h": "Who cost <b>more?</b>",
+"caption": "Only wingers today.\n\nThree rounds: Elanga or Gittens, Martial or Kulusevski, Barnes or Bailey.\n\nHow many did you get? Be honest 👇",
+"tags": "#winger #premierleague",
+"q": [
+[
+[
+"Elanga",
+"Newcastle, 2025",
+"newcastle",
+55.0,
+"new",
+""
+],
+[
+"Gittens",
+"Chelsea, 2025",
+"chelsea",
+48.5,
+"che",
+""
+]
+],
+[
+[
+"Martial",
+"Man United, 2015",
+"manutd",
+36.0,
+"utd",
+""
+],
+[
+"Kulusevski",
+"Tottenham, 2023",
+"tottenham",
+25.0,
+"tot",
+""
+]
+],
+[
+[
+"Barnes",
+"Newcastle, 2023",
+"newcastle",
+38.0,
+"new",
+""
+],
+[
+"Bailey",
+"Aston Villa, 2021",
+"astonvilla",
+30.0,
+"whu",
+""
+]
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"id": "quiz-03-20"
+},
+{
+"date": "2027-03-21",
+"kind": "guess",
+"name": "Chris Wood",
+"shirt": [
+"Wood",
+"",
+"new"
+],
+"line": "New Zealand’s record scorer",
+"caption": "From £3M to £25M.\n\nWhen did you know it? 👇",
+"tags": "#chriswood #newzealand #newcastle",
+"d": [
+[
+"leicester",
+"leeds",
+2015,
+3.0
+],
+[
+"leeds",
+"burnley",
+2017,
+15.0
+],
+[
+"burnley",
+"newcastle",
+2022,
+25.0
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirt: our own illustration.",
+"id": "guess-03-21"
+},
+{
+"date": "2027-03-22",
+"kind": "quiz",
+"sub": [
+"Same club: Newcastle",
+"Same club: Liverpool",
+"Same club: Aston Villa"
+],
+"h": "Who cost <b>more?</b>",
+"caption": "Three clubs, six players.\n\nThree rounds: Thiaw or Hall, Keïta or Leoni, A. Onana or Maatsen.\n\nHow many did you get? Be honest 👇",
+"q": [
+[
+[
+"Thiaw",
+"Newcastle, 2025",
+"newcastle",
+34.6,
+"new",
+""
+],
+[
+"Hall",
+"Newcastle, 2024",
+"newcastle",
+28.0,
+"new",
+""
+]
+],
+[
+[
+"Keïta",
+"Liverpool, 2017",
+"liverpool",
+48.0,
+"liv",
+""
+],
+[
+"Leoni",
+"Liverpool, 2025",
+"liverpool",
+26.0,
+"liv",
+""
+]
+],
+[
+[
+"A. Onana",
+"Aston Villa, 2024",
+"astonvilla",
+50.0,
+"whu",
+""
+],
+[
+"Maatsen",
+"Aston Villa, 2024",
+"astonvilla",
+35.0,
+"whu",
+""
+]
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"id": "quiz-03-22",
+"tags": "#premierleague"
+},
+{
+"date": "2027-03-23",
+"kind": "flip",
+"hook": "Two seasons.<br><b>£44M more.</b>",
+"q": [
+"Tottenham paid<br><b>too much?</b>",
+"Yes or no"
+],
+"caption": "2024: Man City paid £30.8M for Sávio.\n2026: Tottenham paid £75M.\n\nDid Tottenham pay too much? 👇",
+"tags": "#savio #tottenham #mancity",
+"buy": [
+30.8,
+"2024: bought",
+"mancity",
+"Man City"
+],
+"sell": [
+75.0,
+"2026: sold",
+"tottenham",
+"Tottenham"
+],
+"profit": "+ £44.2M<br><b>in two years</b>",
+"src": "Sávio. Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"shirts": [
+[
+"Sávio",
+"",
+"mci"
+],
+[
+"Sávio",
+"",
+"tot"
+]
+],
+"id": "flip-03-23"
+},
+{
+"date": "2027-03-24",
+"kind": "guess",
+"name": "Aaron Ramsdale",
+"shirt": [
+"Ramsdale",
+"",
+"eng"
+],
+"line": "One keeper, £60.5M in fees",
+"caption": "A keeper with three big moves in five years.\n\nWhen did you know it? 👇",
+"tags": "#ramsdale #arsenal #goalkeeper",
+"d": [
+[
+"bournemouth",
+"sheffieldutd",
+2020,
+18.5
+],
+[
+"sheffieldutd",
+"arsenal",
+2021,
+24.0
+],
+[
+"arsenal",
+"southampton",
+2024,
+18.0
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirt: our own illustration.",
+"id": "guess-03-24"
+},
+{
+"date": "2027-03-25",
+"kind": "quiz",
+"sub": [
+"The two biggest",
+"2026 did not change this",
+"Last one. Careful!"
+],
+"h": "More <b>World Cups?</b>",
+"caption": "World Cup titles, 2026 included.\n\nHow many did you get? Be honest 👇",
+"q": [
+[
+[
+"Brazil",
+"South America",
+"flagbra-own",
+5,
+"bra",
+""
+],
+[
+"Italy",
+"Europe",
+"flagita-own",
+4,
+"ita",
+""
+]
+],
+[
+[
+"Argentina",
+"South America",
+"flag-argentina",
+3,
+"arg",
+""
+],
+[
+"Germany",
+"Europe",
+"flagger-own",
+4,
+"ger",
+""
+]
+],
+[
+[
+"France",
+"Europe",
+"flag-france",
+2,
+"fra",
+""
+],
+[
+"England",
+"Europe",
+"flag-england",
+1,
+"eng",
+""
+]
+]
+],
+"count": "n",
+"note": "Shirts: our own illustrations",
+"src": "World Cup titles up to 2026. Source: Wikipedia. Shirts: our own illustrations.",
+"tags": "#worldcup #brazil #germany",
+"capsrc": "Wikipedia",
+"id": "quiz-03-25"
+},
+{
+"date": "2027-03-26",
+"kind": "flip",
+"hook": "From Chelsea<br>to <b>Man City</b>",
+"q": [
+"Bargain<br><b>for City?</b>",
+"Yes or no"
+],
+"caption": "2019: Chelsea paid £40M for Mateo Kovačić.\n2023: Man City paid £25M.\n\n£15M less than Chelsea paid. A bargain? 👇",
+"tags": "#kovacic #mancity #chelsea",
+"buy": [
+40.0,
+"2019: bought",
+"chelsea",
+"Chelsea"
+],
+"sell": [
+25.0,
+"2023: sold",
+"mancity",
+"Man City"
+],
+"profit": "− £15M<br><b>in four years</b>",
+"src": "Mateo Kovačić. Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"shirts": [
+[
+"Kovačić",
+"",
+"che"
+],
+[
+"Kovačić",
+"",
+"mci"
+]
+],
+"id": "flip-03-26"
+},
+{
+"date": "2027-03-27",
+"kind": "quiz",
+"sub": [
+"Two left backs",
+"Two right backs",
+"Last one. Careful!"
+],
+"h": "Who cost <b>more?</b>",
+"caption": "Only defenders today.\n\nThree rounds: Chilwell or Shaw, Porro or Semedo, D. Sánchez or Otamendi.\n\nHow many did you get? Be honest 👇",
+"tags": "#defender #premierleague",
+"q": [
+[
+[
+"Chilwell",
+"Chelsea, 2020",
+"chelsea",
+45.0,
+"che",
+""
+],
+[
+"Shaw",
+"Man United, 2014",
+"manutd",
+30.0,
+"utd",
+""
+]
+],
+[
+[
+"Porro",
+"Tottenham, 2023",
+"tottenham",
+34.5,
+"tot",
+""
+],
+[
+"Semedo",
+"Wolves, 2020",
+"wolves",
+27.6,
+"wolv",
+""
+]
+],
+[
+[
+"D. Sánchez",
+"Tottenham, 2017",
+"tottenham",
+42.0,
+"tot",
+""
+],
+[
+"Otamendi",
+"Man City, 2015",
+"mancity",
+32.0,
+"mci",
+""
+]
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"id": "quiz-03-27"
+},
+{
+"date": "2027-03-28",
+"kind": "guess",
+"name": "Álvaro Morata",
+"shirt": [
+"Morata",
+"",
+"esp"
+],
+"line": "European champion 2024",
+"caption": "Two clues, more than £110 million.\n\nWhen did you know it? 👇",
+"tags": "#morata #chelsea #spain",
+"d": [
+[
+"realmadrid",
+"chelsea",
+2017,
+60.0
+],
+[
+"chelsea",
+"atletico",
+2020,
+50.4
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirt: our own illustration.",
+"id": "guess-03-28"
+},
+{
+"date": "2027-03-29",
+"kind": "quiz",
+"sub": [
+"Same club, same summer",
+"Both came to Liverpool",
+"Last one. Careful!"
+],
+"h": "Who cost <b>more?</b>",
+"caption": "Famous names today.\n\nThree rounds: Bernardo or Danilo, Firmino or Thiago, David Luiz or Oxlade.\n\nHow many did you get? Be honest 👇",
+"q": [
+[
+[
+"Bernardo",
+"Man City, 2017",
+"mancity",
+43.0,
+"mci",
+""
+],
+[
+"Danilo",
+"Man City, 2017",
+"mancity",
+26.5,
+"mci",
+""
+]
+],
+[
+[
+"Firmino",
+"Liverpool, 2015",
+"liverpool",
+29.0,
+"liv",
+""
+],
+[
+"Thiago",
+"Liverpool, 2020",
+"liverpool",
+20.0,
+"liv",
+""
+]
+],
+[
+[
+"David Luiz",
+"Paris SG, 2014",
+"psg",
+50.0,
+"psg",
+""
+],
+[
+"Oxlade",
+"Liverpool, 2017",
+"liverpool",
+35.0,
+"liv",
+""
+]
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"id": "quiz-03-29",
+"tags": "#premierleague"
+},
+{
+"date": "2027-03-30",
+"kind": "flip",
+"hook": "Five times<br><b>the price</b>",
+"q": [
+"Crazy or<br><b>smart?</b>",
+"Tell us"
+],
+"caption": "2022: Southampton paid £10.5M for Roméo Lavia.\n2023: Chelsea paid £53M.\n\nCrazy or smart from Chelsea? 👇",
+"tags": "#lavia #chelsea #southampton",
+"buy": [
+10.5,
+"2022: bought",
+"southampton",
+"Southampton"
+],
+"sell": [
+53.0,
+"2023: sold",
+"chelsea",
+"Chelsea"
+],
+"profit": "+ £42.5M<br><b>in one year</b>",
+"src": "Roméo Lavia. Fees as reported at the time. Source: Wikipedia. Shirts: our own illustrations.",
+"shirts": [
+[
+"Lavia",
+"",
+"sou"
+],
+[
+"Lavia",
+"",
+"che"
+]
+],
+"id": "flip-03-30"
+},
+{
+"date": "2027-03-31",
+"kind": "guess",
+"name": "Gerard Deulofeu",
+"shirt": [
+"Deulofeu",
+"",
+"barca"
+],
+"line": "Barcelona sold him twice",
+"caption": "Out, back, and out again.\n\nWhen did you know it? 👇",
+"tags": "#deulofeu #barcelona #everton",
+"d": [
+[
+"barcelona",
+"everton",
+2015,
+4.3
+],
+[
+"everton",
+"barcelona",
+2017,
+10.6
+],
+[
+"barcelona",
+"watford",
+2018,
+11.5
+]
+],
+"src": "Fees as reported at the time. Source: Wikipedia. Shirt: our own illustration.",
+"id": "guess-03-31"
 }
 ]
