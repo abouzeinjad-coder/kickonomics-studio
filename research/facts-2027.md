@@ -55,12 +55,12 @@ Built for May (English Wikipedia article text and career tables; league or singl
 - Giggs 22 seasons, England schoolboys; Vieira last kick 2005; Klinsmann dive v Sheffield Wednesday 1994, baker 1982; Keane trials, 3.75m; Rivellino flip flap, kick-off story; Fowler 4:33 v Arsenal, Fair Play 1997.
 - Matthaus five World Cups; Garrincha 6 cm, one defeat in 50; Silva goalkeeper, Sha Tin Oct 2026; Adams captain at 21, Sporting Chance 2000; Adriano 7 goals Copa 2004; Rummenigge song 1983 no. 43.
 - Seaman ponytail 2005, 1,000th game; Ballack 2002; Laudrup five titles, Swansea 2013; Dida three saves 2003, volleyball; Breitner 150,000 DM, penalty 1974; Van Persie parents, 50 goals record until 2025.
-- Schweinsteiger skiing, 500th game 23 May 2015; Hierro 128 for Real; Sneijder 134 caps; Robben Groningen 2020; Mancini interview panel, 37 games; Vialli 12.5m, no agent; Voller finals 1986, 1990, 2002.
+- Schweinsteiger skiing, 500th game 23 May 2015; Hierro 128 for Real; Sneijder 134 caps; Robben Groningen 2020; Mancini interview panel, 37 games (record until Spain in 2026); Vialli 12.5m, no agent; Voller finals 1986, 1990, 2002.
 - Guardiola Cruyff half-time, German 4-5 hours; Toni 31 goals 2006, 22 goals 2015; Maier duck, 442; Effenberg Dallas 1994, MVP 2001; Marcelo grandfather; Charlton Munich 1958, 1968.
 
 Built for June (English Wikipedia article text and career tables; league totals where the full table does not add up):
 - Van Nistelrooy missed penalty v Arsenal 2003, 150 in 219; Okocha holiday 1990, Bolton shirts; Lahm Guardiola quote, goal v Costa Rica 2006; Nordahl 43 in 33, five capocannoniere; Cech skull 2006, headguard 20 Jan 2007, ice hockey.
-- Deco debut winner v Brazil 2-1 (2003); Hagi 35 m v Colombia 1994, blond 1998; Thuram two goals v Croatia 1998, UNICEF 2010; Podolski 9 seconds v Ecuador 2013, kebab shop; Kanu heart operation Nov 1996, hat-trick at Chelsea Oct 1999.
+- Deco debut winner v Brazil 2-1 (2003); Hagi 35 m v Colombia 1994, blond 1998; Thuram two goals v Croatia 1998, UNICEF 2010; Podolski 9 seconds v Ecuador 2013 (record until Wirtz, 7 seconds v France, March 2024), kebab shop; Kanu heart operation Nov 1996, hat-trick at Chelsea Oct 1999.
 - Platini spirometer test at Metz, Ballon d'Or 1983-85; Litmanen four decades, statue Lahti 10 Oct 2010; Makelele Bentley quote, the role; Solskjaer four goals 6 Feb 1999, final 1999; Barthez kiss, Le Mans 2014-17.
 - Boban 13 May 1990, missed the 1990 World Cup, forgiven; Fontaine 13 goals, stopped at 28; Sammer 23 + 51 caps, Ballon d'Or 1996; Rui Costa red card 6 Sept 1997, tears in Florence; Trezeguet golden goal 2000, bar 2006.
 - Blanc first golden goal 28 June 1998, red card v Croatia; Arshavin four at Anfield 2009, fashion degree; Desailly red card final 1998, CL 1993 + 1994; Suker six goals 1998, lob v Schmeichel; Brehme 85th minute, 1996 down, 1998 champion.
