@@ -1,25 +1,24 @@
 # How Ronaldo Made $2 Billion
 
-YouTube, long video, 16:9, voice George. Draft 2. Planned for the day he scores goal 1,000.
-Idea: a price tag for one goal, on screen the whole time. It goes up at every club.
+YouTube, long video, 16:9, voice George. Draft 3. Planned for the day he scores goal 1,000.
+Idea: a price tag for one goal, on screen the whole time. It goes up at every club. Every part ends with a hook into the next one.
 
 ## 1. The hook
-How much is one Ronaldo goal worth?
-At his first big club, about seven hundred thousand dollars.
-At his last one, more than four million.
-Same player. Same job. Six times the price.
-And here is the strange part. The older he got, the more expensive his goals became.
-Five price tags. Two billion dollars. And one reason that explains everything.
-Let's follow the money.
+This goal cost seven hundred thousand dollars.
+This goal cost more than four million.
+The same man scored both.
+And the expensive one? He scored it when he was old.
+Five price tags. Two billion dollars.
+And the reason has nothing to do with football.
 
 ## 2. Fifteen hundred pounds
 Madeira. A small island in the Atlantic.
 His mother cooks and cleans. His father is a gardener. All the children share one room.
 At twelve, Cristiano leaves home for Lisbon. The fee? Fifteen hundred pounds.
-Remember that number.
+Remember that number. Because six years later, the same boy costs eight thousand times more.
 
 ## 3. Price tag one: Manchester
-At eighteen, he signs for Manchester United.
+Twelve million pounds. Manchester United. He is eighteen.
 One hundred and eighteen goals. A Champions League. His first Ballon d'Or.
 And the price tag? About seven hundred thousand dollars per goal.
 Now guess. What happens to the price when he becomes the best player in the world?
@@ -30,20 +29,23 @@ And he gives them everything. Four hundred and fifty goals in nine seasons. Four
 So the price must explode. Right?
 Wrong. About seven hundred and eighty thousand dollars per goal. Almost the same as before.
 The best Ronaldo we ever saw was a bargain.
+But one club is about to pay more than double. For an older Ronaldo.
 
 ## 5. Price tag three: Turin
-Then he turns thirty-three. The age when footballers get cheaper.
-Juventus pays one hundred million euros for him.
+He is thirty-three. The age when footballers get cheaper.
+But Juventus pays one hundred million euros for him.
 He scores less than he did in Madrid. But the price of one goal more than doubles.
 Almost two million dollars.
-Something is going on here. And it has nothing to do with goals.
+Fewer goals. More money. Something is going on here.
+And then, it all falls apart.
 
 ## 6. Price tag four: the fall
 He goes back to Manchester. The dream return.
 It becomes a nightmare. The coach puts him on the bench. Ronaldo says he feels betrayed.
 The contract ends. He is thirty-seven, and he has no club.
 Twenty-seven goals. More than two million dollars each.
-And many people say: he is finished.
+Many people say: he is finished.
+They are wrong. The biggest price tag is still missing.
 
 ## 7. Price tag five: Saudi Arabia
 Five weeks later, he signs for the highest salary football had ever seen.
@@ -51,24 +53,25 @@ Al Nassr. About six hundred and sixty million dollars in a little more than thre
 More than four million dollars. Per goal.
 In his last full year, he made more than eight hundred thousand dollars a day.
 Even on the days he did not touch a ball.
+But why? Why pay six times more for a man who is almost forty?
 
 ## 8. The reason
-So why does an older player cost more?
 Because nobody was paying for the goals anymore. They were paying for the name.
 Almost one billion people follow him. No one on earth has more fans.
 CR7 is clothes, perfume, gyms and hotels. Nike gave him a deal for life.
 The name alone has made him around seven hundred million dollars. About twice what Madrid paid him to play.
 His legs got older. His name did not.
+And that name did something no active athlete had ever done.
 
 ## 9. Two billion
 One point four billion from playing. Seven hundred million from the name.
-More than two billion dollars, before tax. No active athlete had ever done that.
+More than two billion dollars, before tax.
 When he became a billionaire, he said it was like winning a Golden Ball.
 And it all started with fifteen hundred pounds.
+But wait. One price tag is still empty.
 
 ## 10. The question
-Now he has a thousand goals. And there is one price tag left. Yours.
-You own a club. You can buy one Ronaldo.
+It is yours. You own a club. You can buy one Ronaldo.
 The young one from Manchester. The king of Madrid. Or the name in Saudi Arabia.
 Which one do you take? Write it in the comments.
 And subscribe, for the numbers behind the game.
