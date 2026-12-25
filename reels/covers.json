@@ -1,0 +1,297 @@
+{
+ "legend-ronaldo": {
+  "bg": "assets/flow/frames/b4.png",
+  "tag": "THE LEGENDS",
+  "t": [
+   "The worst",
+   "haircut was",
+   "*a trick*"
+  ],
+  "img": [
+   {
+    "f": "assets/shirts/legends/ronaldo-nat.png",
+    "s": "left:-30px;top:850px;width:790px;transform:rotate(-6deg)"
+   }
+  ],
+  "art": 0,
+  "st": "left:600px;top:1130px;width:430px;height:430px"
+ },
+ "legend-henry": {
+  "bg": "assets/flow/frames/b4.png",
+  "tag": "THE LEGENDS",
+  "t": [
+   "6 goals",
+   "changed",
+   "*his life*"
+  ],
+  "img": [
+   {
+    "f": "assets/shirts/legends/henry-nat.png",
+    "s": "left:330px;top:850px;width:790px;transform:rotate(6deg)"
+   }
+  ],
+  "art": 0,
+  "st": "left:50px;top:1130px;width:430px;height:430px"
+ },
+ "legend-maradona": {
+  "bg": "assets/flow/frames/b4.png",
+  "tag": "THE LEGENDS",
+  "t": [
+   "Fans started",
+   "*a church* for him"
+  ],
+  "img": [
+   {
+    "f": "assets/shirts/legends/maradona-nat.png",
+    "s": "left:-30px;top:850px;width:790px;transform:rotate(-6deg)"
+   }
+  ],
+  "art": 0,
+  "st": "left:600px;top:1130px;width:430px;height:430px"
+ },
+ "legend-beckham": {
+  "bg": "assets/flow/frames/b4.png",
+  "tag": "THE LEGENDS",
+  "t": [
+   "1 contract line.",
+   "*1 football club.*"
+  ],
+  "img": [
+   {
+    "f": "assets/shirts/legends/beckham-nat.png",
+    "s": "left:330px;top:850px;width:790px;transform:rotate(6deg)"
+   }
+  ],
+  "art": 0,
+  "st": "left:50px;top:1130px;width:430px;height:430px"
+ },
+ "legend-pele": {
+  "bg": "assets/flow/frames/b4.png",
+  "tag": "THE LEGENDS",
+  "t": [
+   "Too good",
+   "*to be sold*"
+  ],
+  "img": [
+   {
+    "f": "assets/shirts/legends/pele-nat.png",
+    "s": "left:-30px;top:850px;width:790px;transform:rotate(-6deg)"
+   }
+  ],
+  "art": 0,
+  "st": "left:600px;top:1130px;width:430px;height:430px"
+ },
+ "legend-cruyff": {
+  "bg": "assets/flow/frames/b4.png",
+  "tag": "THE LEGENDS",
+  "t": [
+   "Why only",
+   "*2 stripes?*"
+  ],
+  "img": [
+   {
+    "f": "assets/shirts/legends/cruyff-nat.png",
+    "s": "left:330px;top:850px;width:790px;transform:rotate(6deg)"
+   }
+  ],
+  "art": 1,
+  "st": "left:50px;top:1130px;width:430px;height:430px"
+ },
+ "legend-buffon": {
+  "bg": "assets/flow/frames/b4.png",
+  "tag": "THE LEGENDS",
+  "t": [
+   "Goalkeeper?",
+   "He was *a*",
+   "*midfielder*"
+  ],
+  "img": [
+   {
+    "f": "assets/shirts/legends/buffon-nat.png",
+    "s": "left:-30px;top:850px;width:790px;transform:rotate(-6deg)"
+   }
+  ],
+  "art": 1,
+  "st": "left:600px;top:1130px;width:430px;height:430px"
+ },
+ "legend-pirlo": {
+  "bg": "assets/flow/frames/b4.png",
+  "tag": "THE LEGENDS",
+  "t": [
+   "World champion.",
+   "*Winemaker.*"
+  ],
+  "img": [
+   {
+    "f": "assets/shirts/legends/pirlo-nat.png",
+    "s": "left:330px;top:850px;width:790px;transform:rotate(6deg)"
+   }
+  ],
+  "art": 0,
+  "st": "left:50px;top:1130px;width:430px;height:430px;background:#C9B27A"
+ },
+ "legend-iniesta": {
+  "bg": "assets/flow/frames/b4.png",
+  "tag": "THE LEGENDS",
+  "t": [
+   "His club was",
+   "broke. *He paid*"
+  ],
+  "img": [
+   {
+    "f": "assets/shirts/legends/iniesta-nat.png",
+    "s": "left:-30px;top:850px;width:790px;transform:rotate(-6deg)"
+   }
+  ],
+  "art": 0,
+  "st": "left:600px;top:1130px;width:430px;height:430px"
+ },
+ "ronaldo-counter": {
+  "bg": "assets/flow/frames/a2.png",
+  "dim": 0.75,
+  "tag": "FOOTBALL MONEY",
+  "t": [
+   "He earns",
+   "*$9.51*",
+   "per second"
+  ],
+  "img": [
+   {
+    "f": "assets/players/ronaldo.png",
+    "s": "left:120px;top:850px;width:1010px"
+   }
+  ],
+  "glow": "#8a6a10",
+  "gy": 66
+ },
+ "enzo-guess": {
+  "bg": "assets/flow/frames/a4.png",
+  "dim": 0.6,
+  "tag": "GUESS THE FEE",
+  "t": [
+   "How much",
+   "*did he cost?*"
+  ],
+  "img": [
+   {
+    "f": "assets/players/enzo.png",
+    "s": "left:200px;top:760px;width:820px"
+   }
+  ]
+ },
+ "film-united-vo": {
+  "bg": "assets/flow/frames/b1.png",
+  "bgmove": "translateY(360px) scale(1.25)",
+  "dim": 1.25,
+  "noglow": 1,
+  "tag": "FOOTBALL MONEY",
+  "t": [
+   "Man United:",
+   "*£815M*",
+   "only interest"
+  ]
+ },
+ "spain-money": {
+  "bg": "assets/flow/frames/a2.png",
+  "dim": 0.8,
+  "tag": "FOOTBALL MONEY",
+  "t": [
+   "World Cup win:",
+   "*€755,000*",
+   "per player"
+  ],
+  "img": [
+   {
+    "f": "assets/shirts/spain.png",
+    "s": "left:180px;top:900px;width:720px;transform:rotate(-5deg)"
+   }
+  ],
+  "glow": "#8a1a10",
+  "gy": 70
+ },
+ "neymar-record": {
+  "bg": "assets/flow/frames/a4.png",
+  "dim": 0.6,
+  "tag": "TRANSFER RECORD",
+  "t": [
+   "*€222M*",
+   "Who beats it?"
+  ],
+  "img": [
+   {
+    "f": "assets/players/neymar.png",
+    "s": "left:150px;top:830px;width:800px"
+   }
+  ]
+ },
+ "film-messi-vo": {
+  "bg": "assets/flow/frames/a1.png",
+  "noglow": 1,
+  "tag": "FOOTBALL MONEY",
+  "t": [
+   "1 contract",
+   "*€555M*"
+  ],
+  "img": [
+   {
+    "f": "assets/shirts/messi.png",
+    "s": "left:210px;top:930px;width:700px;transform:rotate(-5deg)"
+   }
+  ]
+ },
+ "boss-01": {
+  "bg": "assets/flow/frames/b2.png",
+  "dim": 1.35,
+  "noglow": 1,
+  "tag": "YOU’RE THE BOSS · EP. 1",
+  "t": [
+   "Sell your star",
+   "*for £100M?*"
+  ],
+  "pl": "You decide: A or B"
+ },
+ "film-rich-vo": {
+  "bg": "assets/flow/frames/c1.png",
+  "noglow": 1,
+  "tag": "3 STARS, 3 SECONDS",
+  "t": [
+   "Born *poor*",
+   "or *rich?*"
+  ]
+ },
+ "quiz-01": {
+  "bg": "assets/flow/frames/a4.png",
+  "dim": 0.6,
+  "tag": "3 ROUNDS",
+  "t": [
+   "Who cost",
+   "*more?*"
+  ],
+  "img": [
+   {
+    "f": "assets/players/ronaldo.png",
+    "s": "left:-330px;top:800px;width:1080px"
+   },
+   {
+    "f": "assets/players/enzo.png",
+    "s": "left:480px;top:840px;width:720px"
+   }
+  ]
+ },
+ "receipt-neymar": {
+  "bg": "assets/flow/frames/a3.png",
+  "noglow": 1,
+  "tag": "THE RECEIPT",
+  "t": [
+   "Neymar’s",
+   "real price:",
+   "*€449M*"
+  ],
+  "img": [
+   {
+    "f": "assets/players/neymar.png",
+    "s": "left:140px;top:850px;width:840px"
+   }
+  ]
+ }
+}
