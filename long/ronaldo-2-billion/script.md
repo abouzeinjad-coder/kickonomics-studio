@@ -1,6 +1,6 @@
 # How Ronaldo Made $2 Billion
 
-YouTube, long video, 16:9, voice George. Draft 3. Planned for the day he scores goal 1,000.
+YouTube, long video, 16:9, voice George. Draft 3. On hold: idea for the time around goal 1,000, not decided yet.
 Idea: a price tag for one goal, on screen the whole time. It goes up at every club. Every part ends with a hook into the next one.
 
 ## 1. The hook
