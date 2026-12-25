@@ -20,7 +20,7 @@ Remember that number. Fifteen hundred pounds.
 
 ## 3. Manchester
 Six years later, Manchester United pays twelve million pounds. For a teenager.
-People call it crazy.
+It is a record in England for a player that young.
 He scores one hundred and eighteen goals, wins the Champions League, and wins his first Ballon d'Or.
 Then Real Madrid calls. The price? Eighty million pounds. A world record.
 United sells him for almost seven times what it paid.
