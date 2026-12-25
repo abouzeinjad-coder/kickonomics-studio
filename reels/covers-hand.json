@@ -556,20 +556,5 @@
    "*Fans are furious*"
   ],
   "pl": "What now, boss?"
- },
- "film-ronaldo-1000": {
-  "bg": "assets/flow/frames/h1.png",
-  "noglow": 1,
-  "tag": "8 GOALS FROM 1,000",
-  "t": [
-   "What is one",
-   "goal *worth?*"
-  ],
-  "img": [
-   {
-    "f": "assets/players/ronaldo-wc26-face.jpg",
-    "s": "left:84px;top:850px;width:912px;border-radius:36px;border:6px solid #F2B705"
-   }
-  ]
  }
 }

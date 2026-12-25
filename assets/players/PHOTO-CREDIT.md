@@ -13,6 +13,5 @@ Cut-outs from Wikimedia Commons photos, backgrounds removed. Adapted CC BY-SA fi
 - yamal.png: Bryan Berlin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-144_(cropped).jpg
 - shearer.png: Kev North, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Alan_Shearer_1998.jpg
 - neymar.png: Antoine Dellenbach, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Neymar_Jr_presentation_-_Press_conference_for_PSG_001.jpg
-- ronaldo-wc26.jpg: Bryan Berlin / WikiPortraits, CC BY-SA 4.0, cropped, https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-070.jpg
-- ronaldo-wc26-goal.jpg: Bryan Berlin / WikiPortraits, CC BY-SA 4.0, cropped, https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-086.jpg
-- ronaldo-wc26-face.jpg: Bryan Berlin / WikiPortraits, CC BY-SA 4.0, cropped, https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-087.jpg
+- ronaldo-full-face.jpg: Bryan Berlin / WikiPortraits, CC BY-SA 4.0, cropped and sharpened, https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-087.jpg
+- ronaldo-full-back.jpg: Bryan Berlin / WikiPortraits, CC BY-SA 4.0, cropped and sharpened, https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-070.jpg

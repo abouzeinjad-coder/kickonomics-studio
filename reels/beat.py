@@ -25,7 +25,9 @@ for i in range(int(T)): add(i,ding,.11);add(i+.07,ding,.07)
 import os
 if len(sys.argv)>4 and os.path.exists(sys.argv[4]):
     for l in open(sys.argv[4]):
-        k,t0,t1=l.split();t0,t1=float(t0),float(t1);x=np.arange(int((t1-t0)*R))/R
+        k,t0,t1=l.split()
+        if k in('boom','whoosh'): continue   # only used by tools/song.py
+        t0,t1=float(t0),float(t1);x=np.arange(int((t1-t0)*R))/R
         if k=='print': z=np.diff(rng.normal(size=len(x)+1))*(.35+.65*(np.sin(2*np.pi*38*x)>0))+.5*np.sign(np.sin(2*np.pi*190*x));g=.16
         else: z=(np.sin(2*np.pi*1320*x)+np.sin(2*np.pi*1650*x))*(.5+.5*np.sign(np.sin(2*np.pi*22*x)));g=.2
         r=min(400,len(x)//4);z[:r]*=np.linspace(0,1,r);z[-r:]*=np.linspace(1,0,r);add(t0,z,g)
