@@ -14,12 +14,12 @@
 <div class="t" data-a="3.7" data-z="7.3"><p>World Cup final 2022. It’s 3–3.</p><h1>Minute 123.</h1></div>
 <div class="t" data-a="7.7" data-z="10.4"><p>If it goes in:</p><h1>France wins.</h1></div>
 <div class="t" data-a="10.7" data-z="13.7"><p>If it stays out:</p><h1>Messi lives.</h1></div>
-<div class="t" data-a="14" data-z="16.6"><p>Seconds left.</p><h1>Nobody breathes.</h1></div>
+<div class="t" data-a="14" data-z="16.6"><p>Seconds left.</p><h1>Don’t blink.</h1></div>
 <div class="t" data-a="16.75" data-z="19.6"><p>Emiliano Martínez</p><h1 style="font-size:230px"><em>SAVED.</em></h1></div>
 <div class="t" data-a="19.8" data-z="99"><p>Messi wins on penalties.</p><h1 style="font-size:100px">Best save ever? 👇</h1><p style="margin-top:22px;font-size:46px">Follow @thekickonomics</p></div>
 <div id="num"><s id="nl">MILLISECONDS TO THE LINE</s><b id="nv"></b></div>
 
-<p class="src">World Cup final, 18 December 2022. Prize money: FIFA, $42M for the winner and $30M for the runner-up, paid to the federations. Ball, foot, timing and flight are our own illustration.</p><div id="fl"></div>
+<p class="src">World Cup final, 18 December 2022. Prize money: FIFA, $42M for the winner and $30M for the runner-up, paid to the federations. The goalkeeper is our own AI-made cartoon character. Timing and flight are our own illustration.</p><div id="fl"></div>
 <script>
 const $=q=>document.querySelector(q),cl=x=>Math.max(0,Math.min(1,x)),eo=x=>1-(1-cl(x))**3,ss=x=>(x=cl(x))*x*(3-2*x),mix=(a,b,k)=>a+(b-a)*k;
 const DURATION=23,HIT=16.6,G=c.getContext('2d'),R=92,LINE=660,GY=1262,TOP=700,BY=1010;
@@ -36,6 +36,7 @@ const bc=document.createElement('canvas');function ball(rad,rz,ry,wire){const N=
   D[i]=mix(cl(r/255)*255,11,W);D[i+1]=mix(cl(v/255)*255,61,W);D[i+2]=mix(cl(v*.98/255)*255,46,W);D[i+3]=255*A*mix(1,cl(ln),W)}g.putImageData(im,0,0);return N}
 const rnd=(i,k)=>{const x=Math.sin(i*127.1+k*311.7)*43758.5453;return x-Math.floor(x)};
 const ms=t=>t<7.4?Math.max(12,Math.round(300*Math.exp(-t/7.4*3.22))):12;
+const IM={};for(const n of['body','hip','shorts','legL','armL','armR','wire']){const i=new Image();i.src='../../assets/characters/keeper/'+n+'.png';IM[n]=i}
 function seek(t){const g=G;g.setTransform(1,0,0,1,0,0);g.fillStyle='#F5F3EC';g.fillRect(0,0,1080,1920);
  const near=LINE-R-175,ap=cl(t/7.4),wire=ss((t-7.4)/.5)*(1-ss((t-13.6)/.5)),after=t-HIT;
  let bx=near-255*Math.exp(-ap*3.6)*(1-ap**6),by=BY-70*(1-ap)**2,rz=t*1.5;if(t>7.4)rz=7.4*1.5+(t>13.8?(t-13.8)*.5:0);
@@ -63,14 +64,18 @@ function seek(t){const g=G;g.setTransform(1,0,0,1,0,0);g.fillStyle='#F5F3EC';g.f
  const N=ball(R*z,rz,.5+rz*.15,wire);g.drawImage(bc,bx-N/z/2,by-N/z/2,N/z,N/z);
  // post
  const pw=22,pg=g.createLinearGradient(LINE,0,LINE+pw,0);if(wire>.5){g.strokeStyle='#0B3D2E';g.lineWidth=3;g.strokeRect(LINE,TOP,pw,GY-TOP)}else{pg.addColorStop(0,'#c9cdc8');pg.addColorStop(.35,'#ffffff');pg.addColorStop(1,'#8d958f');g.fillStyle=pg;g.fillRect(LINE,TOP,pw,GY-TOP);g.strokeStyle='#59625c';g.lineWidth=1.6;g.strokeRect(LINE,TOP,pw,GY-TOP);const cg=g.createRadialGradient(LINE+8,TOP+4,2,LINE+11,TOP+11,17);cg.addColorStop(0,'#fff');cg.addColorStop(1,'#969e98');g.fillStyle=cg;g.beginPath();g.arc(LINE+11,TOP+11,16,0,7);g.fill();g.stroke()}
- // foot of the goalkeeper: boot with studs, green sock
- const fk=eo((t-HIT+.34)/.34);if(t>HIT-.36){const kick=after>0?Math.exp(-after*5)*Math.sin(Math.min(after,1)*24)*7:0,dx=mix(760,0,fk)+kick,dy=mix(420,0,fk);g.save();g.translate(near+R+4+dx,BY+dy);g.rotate(.12);
-  const lg=g.createLinearGradient(0,-70,0,150);lg.addColorStop(0,'#1F9A62');lg.addColorStop(1,'#0B3D2E');g.fillStyle=lg;g.beginPath();g.moveTo(66,-34);g.bezierCurveTo(200,-40,420,20,900,330);g.lineTo(860,520);g.bezierCurveTo(420,240,230,140,84,104);g.closePath();g.fill();g.fillStyle='rgba(255,255,255,.85)';g.beginPath();g.moveTo(196,-24);g.lineTo(228,-17);g.lineTo(226,152);g.lineTo(196,141);g.fill();
-  const bg=g.createLinearGradient(14,0,130,0);bg.addColorStop(0,'#D79E00');bg.addColorStop(.5,'#F2B705');bg.addColorStop(1,'#B98600');g.fillStyle=bg;g.beginPath();g.moveTo(16,-168);g.bezierCurveTo(30,-196,66,-190,80,-150);g.bezierCurveTo(92,-104,112,-62,150,-40);g.lineTo(156,96);g.bezierCurveTo(120,132,60,140,18,122);g.closePath();g.fill();g.strokeStyle='rgba(10,15,13,.55)';g.lineWidth=2;g.stroke();
-  g.fillStyle='#0A0F0D';g.beginPath();g.roundRect(8,-172,14,298,7);g.fill();for(const y of[-150,-104,-58,42,92]){g.beginPath();g.roundRect(-5,y,15,22,4);g.fill()}
-  g.strokeStyle='rgba(255,255,255,.9)';g.lineWidth=5;g.beginPath();for(let k=0;k<4;k++){g.moveTo(74+k*13,-122+k*24);g.lineTo(50+k*13,-104+k*24)}g.stroke();g.restore()}
  // goal line
  if(t>6.6&&t<HIT-.36){const k=cl((t-6.6)/.6);g.strokeStyle=`rgba(216,53,42,${k})`;g.lineWidth=3.5;g.setLineDash([16,12]);g.beginPath();g.moveTo(LINE,TOP-70);g.lineTo(LINE,GY+44);g.stroke();g.setLineDash([])}
+ // our own goalkeeper character: body plus separate leg and arms, turned at the joints
+ {const k=eo((t-HIT+.36)/.36),jp=after>0?Math.abs(Math.sin(Math.max(0,after-1.1)*5.2))*46*cl((after-1.1)*3)*(1-ss((after-4.4)/.6)):0,back=ss((after-.75)/.45),m=k*(1-back),cr=t<HIT?ss((t-3.4)/1.2)*(1-k):0,sw=Math.sin(t*2.1)*(1-k)*(1-wire);
+  const up=after>1?ss((after-1)/.35):0,wob=Math.sin(after*10.4)*6*up,K=.4;
+  const kx=LINE+34-10*m,ky=GY+4-jp-26*m,sh2=1-Math.min(1,(jp+26*m)/90);g.fillStyle=`rgba(10,15,13,${(.10+.12*sh2)*(1-wire)})`;g.beginPath();g.ellipse(kx,GY+8,118,11,0,0,7);g.fill();
+  const lay=(w,al)=>{if(al<=.01)return;g.save();g.globalAlpha=al;g.translate(kx,ky);g.scale(K,K*(1-.045*cr));g.rotate((m*15+sw*1.1)*Math.PI/180);g.translate(-(562+100*m),-1780);
+   if(w){g.drawImage(IM.wire,0,0);g.restore();return}
+   const pt=(n,px,py,deg,sub)=>{g.save();g.translate(px,py);g.rotate(deg*Math.PI/180);g.translate(-px,-py);if(sub)sub();g.drawImage(IM[n],0,0);g.restore()};
+   pt('armL',356,1106,m*32+cr*10+up*34+wob*.6+sw*2);pt('armR',770,1106,-m*36-cr*10-up*34-wob*.6-sw*2);
+   if(m>.01)g.drawImage(IM.hip,0,0);pt('shorts',480,1350,m*76,()=>pt('legL',463,1440,m*9));g.drawImage(IM.body,0,0);g.restore()};
+  lay('',1-wire);lay('-w',wire)}
  if(wire>0){g.fillStyle=`rgba(11,61,46,${wire})`;g.font='500 23px "JetBrains Mono"';g.fillText('r = 11 cm',bx-R,by+R+40);g.strokeStyle=g.fillStyle;g.lineWidth=2;g.beginPath();g.moveTo(bx,by);g.lineTo(bx+R,by);g.moveTo(bx-9,by);g.lineTo(bx+9,by);g.moveTo(bx,by-9);g.lineTo(bx,by+9);g.stroke();g.fillStyle=`rgba(216,53,42,${wire})`;g.textAlign='right';g.fillText('goal line',LINE-14,TOP-18);g.textAlign='left'}
  // gold
  if(after>0){for(let i=0;i<230;i++){const a=(rnd(i,1)-.5)*2.7,v=500+1300*rnd(i,2),q=after,dr=1-Math.exp(-q*1.9),x=near+R+Math.cos(a)*v*dr*(rnd(i,3)>.6?.5:-.62),y=BY+Math.sin(a)*v*dr*.62-240*dr+230*q*q*(.4+rnd(i,4)),o=cl(1.25-q/(2.2+1.6*rnd(i,5)));if(o<=0)continue;g.save();g.translate(x,y);g.rotate(rnd(i,6)*6+q*5*(rnd(i,7)-.5));g.fillStyle=['#F2B705','#74ACDF','#FFE08A','#9CC8EA'][i%4];g.globalAlpha=o;const s=7+13*rnd(i,8);g.fillRect(-s/2,-s/2*Math.abs(Math.cos(q*7+i)),s,s*Math.abs(Math.cos(q*7+i))+1);g.restore()}}
@@ -84,4 +89,4 @@ function seek(t){const g=G;g.setTransform(1,0,0,1,0,0);g.fillStyle='#F5F3EC';g.f
  nv.style.transform=t<HIT?`scale(${1+(t>13.9?.05*Math.max(0,Math.sin((t-13.9)*(6+2*(t-13.9))))**6:0)})`:'none';
  const fm=Math.floor(t*24);tc.textContent=after<0?`123:00.${String(300-m).padStart(3,'0')}`:'123:00.300';document.querySelector('.rec i').style.opacity=fm%24<14?1:.25;
  fl.style.opacity=after>=0?.85*Math.exp(-after/.09):(t>=7.4?.35*Math.exp(-(t-7.4)/.08):0)}
-const CUTS=[0,3.7,7.4,10.5,13.8,16.6,19.8];seek(0)</script>
+const CUTS=[0,3.7,7.4,10.5,13.8,16.6,19.8];addEventListener('load',()=>seek(0))</script>
