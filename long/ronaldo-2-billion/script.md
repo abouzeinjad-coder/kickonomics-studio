@@ -94,3 +94,6 @@ And subscribe, for the numbers behind the game.
 | Family, one shared room; lifetime Nike deal, nearly 1B followers | Wikipedia; Forbes | ok |
 
 Update the goal count and the tense on the day of goal 1,000.
+
+## To fix before this video is made
+The £1,500 fee is not safe. Other sources, among them UEFA quoting Sporting's chief scout, say that Nacional owed Sporting about €25,000 and offered Ronaldo to settle the debt. Parts 2 and 9 and the line "eight thousand times more" depend on the £1,500 and need new text.
