@@ -1,7 +1,7 @@
 from PIL import Image,ImageDraw,ImageFilter
 import numpy as np, os, colorsys
 from scipy import ndimage as nd
-D='/home/user/kickonomics-studio/assets/characters/keeper/'
+D=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/assets/characters/keeper/'  # run in a folder with src.jpg (original) and cut.png (rembg result)
 for f in os.listdir(D):os.remove(D+f)
 o=Image.open('cut.png').resize((1125,2000),Image.LANCZOS);a=np.array(o).astype(float)
 A=np.clip((a[...,3]-40)/190,0,1)
