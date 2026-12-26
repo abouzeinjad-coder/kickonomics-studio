@@ -1,0 +1,2 @@
+// node tools/cover-shot.js <reel id> <file.jpg> : renders reels/<id>/cover.html
+const {chromium}=require('playwright'),path=require('path');(async()=>{const [,,id,out]=process.argv,b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1920}});await p.goto('file://'+path.resolve(__dirname,'../reels',id,'cover.html'),{waitUntil:'networkidle'});await p.screenshot({path:out,type:'jpeg',quality:90});await b.close()})()
